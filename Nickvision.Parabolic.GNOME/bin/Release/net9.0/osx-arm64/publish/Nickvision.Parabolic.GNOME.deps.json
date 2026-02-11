@@ -1,0 +1,841 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/osx-arm64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/osx-arm64": {
+      "Nickvision.Parabolic.GNOME/2026.2.2": {
+        "dependencies": {
+          "GirCore.Adw-1": "0.7.0",
+          "Nickvision.Desktop.GNOME": "2026.2.0",
+          "Nickvision.Parabolic.Shared": "2026.2.2"
+        },
+        "runtime": {
+          "Nickvision.Parabolic.GNOME.dll": {}
+        }
+      },
+      "GetText.NET/10.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/GetText.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1.12115"
+          }
+        }
+      },
+      "GirCore.Adw-1/0.7.0": {
+        "dependencies": {
+          "GirCore.Gio-2.0": "0.7.0",
+          "GirCore.Gtk-4.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Adw-1.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Cairo-1.0/0.7.0": {
+        "dependencies": {
+          "GirCore.GObject-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/cairo-1.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.FreeType2-2.0/0.7.0": {
+        "dependencies": {
+          "GirCore.GLib-2.0": "0.7.0",
+          "GirCore.GObject-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/freetype2-2.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Gdk-4.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Cairo-1.0": "0.7.0",
+          "GirCore.GdkPixbuf-2.0": "0.7.0",
+          "GirCore.Gio-2.0": "0.7.0",
+          "GirCore.Pango-1.0": "0.7.0",
+          "GirCore.PangoCairo-1.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Gdk-4.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.GdkPixbuf-2.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Gio-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/GdkPixbuf-2.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Gio-2.0/0.7.0": {
+        "dependencies": {
+          "GirCore.GObject-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Gio-2.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.GLib-2.0/0.7.0": {
+        "runtime": {
+          "lib/net9.0/GLib-2.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.GObject-2.0/0.7.0": {
+        "dependencies": {
+          "GirCore.GLib-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/GObject-2.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Graphene-1.0/0.7.0": {
+        "dependencies": {
+          "GirCore.GObject-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Graphene-1.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Gsk-4.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Gdk-4.0": "0.7.0",
+          "GirCore.Graphene-1.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Gsk-4.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Gtk-4.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Gdk-4.0": "0.7.0",
+          "GirCore.Gsk-4.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Gtk-4.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.HarfBuzz-0.0/0.7.0": {
+        "dependencies": {
+          "GirCore.FreeType2-2.0": "0.7.0",
+          "GirCore.GObject-2.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/HarfBuzz-0.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.Pango-1.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Cairo-1.0": "0.7.0",
+          "GirCore.GObject-2.0": "0.7.0",
+          "GirCore.Gio-2.0": "0.7.0",
+          "GirCore.HarfBuzz-0.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/Pango-1.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "GirCore.PangoCairo-1.0/0.7.0": {
+        "dependencies": {
+          "GirCore.Cairo-1.0": "0.7.0",
+          "GirCore.GObject-2.0": "0.7.0",
+          "GirCore.Pango-1.0": "0.7.0"
+        },
+        "runtime": {
+          "lib/net9.0/PangoCairo-1.0.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "Markdig/0.44.0": {
+        "runtime": {
+          "lib/net9.0/Markdig.dll": {
+            "assemblyVersion": "0.44.0.0",
+            "fileVersion": "0.44.0.0"
+          }
+        }
+      },
+      "Microsoft.Data.Sqlite.Core/10.0.2": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Data.Sqlite.dll": {
+            "assemblyVersion": "10.0.2.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "Microsoft.Toolkit.Uwp.Notifications/7.1.3": {
+        "runtime": {
+          "lib/net5.0/Microsoft.Toolkit.Uwp.Notifications.dll": {
+            "assemblyVersion": "7.1.0.0",
+            "fileVersion": "7.1.3.1"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/10.0.2": {
+        "runtime": {
+          "lib/net9.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "Nickvision.Desktop/2026.2.2": {
+        "dependencies": {
+          "GetText.NET": "10.0.1",
+          "Markdig": "0.44.0",
+          "Microsoft.Data.Sqlite.Core": "10.0.2",
+          "Microsoft.Toolkit.Uwp.Notifications": "7.1.3",
+          "Octokit": "14.0.0",
+          "SQLitePCLRaw.bundle_e_sqlcipher": "2.1.11",
+          "System.Drawing.Common": "10.0.2",
+          "Tmds.DBus": "0.90.2",
+          "Vanara.PInvoke.Kernel32": "5.0.0",
+          "Vanara.PInvoke.PowrProf": "5.0.0",
+          "Vanara.PInvoke.Security": "5.0.0",
+          "Vanara.PInvoke.Shell32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Nickvision.Desktop.dll": {
+            "assemblyVersion": "2026.2.2.0",
+            "fileVersion": "2026.2.2.0"
+          }
+        }
+      },
+      "Nickvision.Desktop.GNOME/2026.2.0": {
+        "dependencies": {
+          "GirCore.Adw-1": "0.7.0",
+          "Nickvision.Desktop": "2026.2.2"
+        },
+        "runtime": {
+          "lib/net9.0/Nickvision.Desktop.GNOME.dll": {
+            "assemblyVersion": "2026.2.0.0",
+            "fileVersion": "2026.2.0.0"
+          }
+        }
+      },
+      "Octokit/14.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/Octokit.dll": {
+            "assemblyVersion": "14.0.0.0",
+            "fileVersion": "14.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlcipher/2.1.11": {
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlcipher": "2.1.11",
+          "SQLitePCLRaw.provider.e_sqlcipher": "2.1.11"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
+            "assemblyVersion": "2.1.11.2622",
+            "fileVersion": "2.1.11.2622"
+          }
+        }
+      },
+      "SQLitePCLRaw.core/2.1.11": {
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
+            "assemblyVersion": "2.1.11.2622",
+            "fileVersion": "2.1.11.2622"
+          }
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlcipher/2.1.11": {
+        "native": {
+          "runtimes/osx-arm64/native/libe_sqlcipher.dylib": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.provider.e_sqlcipher/2.1.11": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        },
+        "runtime": {
+          "lib/net6.0/SQLitePCLRaw.provider.e_sqlcipher.dll": {
+            "assemblyVersion": "2.1.11.2622",
+            "fileVersion": "2.1.11.2622"
+          }
+        }
+      },
+      "System.CodeDom/10.0.2": {
+        "runtime": {
+          "lib/net9.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "System.Drawing.Common/10.0.2": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "10.0.2"
+        },
+        "runtime": {
+          "lib/net9.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          },
+          "lib/net9.0/System.Private.Windows.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          },
+          "lib/net9.0/System.Private.Windows.GdiPlus.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "System.Management/10.0.2": {
+        "dependencies": {
+          "System.CodeDom": "10.0.2"
+        },
+        "runtime": {
+          "lib/net9.0/System.Management.dll": {
+            "assemblyVersion": "10.0.0.2",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "Tmds.DBus/0.90.2": {
+        "runtime": {
+          "lib/net6.0/Tmds.DBus.dll": {
+            "assemblyVersion": "0.90.2.0",
+            "fileVersion": "0.90.2.0"
+          }
+        }
+      },
+      "Vanara.Core/5.0.0": {
+        "runtime": {
+          "lib/net7.0/Vanara.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        },
+        "resources": {
+          "lib/net7.0/fr/Vanara.Core.resources.dll": {
+            "locale": "fr"
+          }
+        }
+      },
+      "Vanara.PInvoke.ComCtl32/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.User32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.ComCtl32.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Cryptography/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Shared": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Cryptography.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Gdi32/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Shared": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Gdi32.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Kernel32/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Shared": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Kernel32.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Ole/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Rpc": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Ole.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.PowrProf/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Kernel32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.PowrProf.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Rpc/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Security": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Rpc.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Security/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Cryptography": "5.0.0",
+          "Vanara.PInvoke.Kernel32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Security.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Shared/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Shared.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.Shell32/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.ComCtl32": "5.0.0",
+          "Vanara.PInvoke.Ole": "5.0.0",
+          "Vanara.PInvoke.ShlwApi": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.Shell32.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.ShlwApi/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Kernel32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.ShlwApi.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Vanara.PInvoke.User32/5.0.0": {
+        "dependencies": {
+          "Vanara.Core": "5.0.0",
+          "Vanara.PInvoke.Gdi32": "5.0.0",
+          "Vanara.PInvoke.Kernel32": "5.0.0"
+        },
+        "runtime": {
+          "lib/net7.0/Vanara.PInvoke.User32.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Nickvision.Parabolic.Shared/2026.2.2": {
+        "dependencies": {
+          "Nickvision.Desktop": "2026.2.2",
+          "System.Management": "10.0.2"
+        },
+        "runtime": {
+          "Nickvision.Parabolic.Shared.dll": {
+            "assemblyVersion": "2026.2.2.0",
+            "fileVersion": "2026.2.2.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nickvision.Parabolic.GNOME/2026.2.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GetText.NET/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LiEFpL8+SV6LUa25qxNvLdiu1osHUhXrxWeewAOYAu1J44xh3dmlBLfAR1tT99BUsRC4c/J5FNQ6In/nxHeqtw==",
+      "path": "gettext.net/10.0.1",
+      "hashPath": "gettext.net.10.0.1.nupkg.sha512"
+    },
+    "GirCore.Adw-1/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ALpX5BPKLs7qaaQECAfZAkppZNazHVWdGca0ilLT1y/nwuHIhK7mixBvccCZPshRYZf+MlbiyTlLeyJ1akQXwA==",
+      "path": "gircore.adw-1/0.7.0",
+      "hashPath": "gircore.adw-1.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Cairo-1.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pAfml9ObPSnxRM6GQEVlGEQWxd3Rw7/k0Y0U+Q5+ja8Pa8m9LdDRDhlNrDyy783NrxyoI1amTcp4aTSfLYkfiA==",
+      "path": "gircore.cairo-1.0/0.7.0",
+      "hashPath": "gircore.cairo-1.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.FreeType2-2.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SLDUDCw2XFxBph5E+xLRkzpCqz+A5JygaNZ+U4jotI2tBsBNQG9qRv85EC5lPtPJa7+XVf1BbWTyV0O/R8tojA==",
+      "path": "gircore.freetype2-2.0/0.7.0",
+      "hashPath": "gircore.freetype2-2.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Gdk-4.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zjBRx2ZY8DDe7Ymr/ID2Xwk05TT0aWslIRbR5tmjSfSfT9NKQ1COw2l0idI1cl0mc8JtK3zWeWg/9RIZqJH6zA==",
+      "path": "gircore.gdk-4.0/0.7.0",
+      "hashPath": "gircore.gdk-4.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.GdkPixbuf-2.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1OHjfGeTvYG6iF7dcdFlC++JurO47VO0Fmw9CkUNk4O6BXr2qHogZKWpnII4AkCiZJlA5sjoeTrxxS1QfIAvVw==",
+      "path": "gircore.gdkpixbuf-2.0/0.7.0",
+      "hashPath": "gircore.gdkpixbuf-2.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Gio-2.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-E0Ubm/FjAgBBW5o4m33TIsnFe9McoOne8bHo6c8mi8ajuDMpAPMhboBgIdQWDvPEMcSkLrdg/NR3kRTUeS/2KQ==",
+      "path": "gircore.gio-2.0/0.7.0",
+      "hashPath": "gircore.gio-2.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.GLib-2.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RaFYLZTRpKYRJrvMa1/ctrQQfAX5rTpZzFRudCp9AVQOdOYQl3LYqVAqc4otFTD6bIXpoV0msm7azGCfyF7XbQ==",
+      "path": "gircore.glib-2.0/0.7.0",
+      "hashPath": "gircore.glib-2.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.GObject-2.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-95ehT1EbreYDFAQJposjK+0olBcWjLSs3hie3j8lL3MtCgrAMFzQuJU8Qdz0jAUl9WX2a0pb5mv1ZkUCFAbbKA==",
+      "path": "gircore.gobject-2.0/0.7.0",
+      "hashPath": "gircore.gobject-2.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Graphene-1.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MI9tWmhQYQr/8mKnETDfNm7owLLl59fB8SZxGb6r+twED8Ht+dVPYRayfnUHZXA2RkI9IcaFBgLoSXMYRGU4CA==",
+      "path": "gircore.graphene-1.0/0.7.0",
+      "hashPath": "gircore.graphene-1.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Gsk-4.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rcwMMx4UIETIzhepudeOmz6Iy9nNofwcs+cpkaO3FJ169aeuY/4wAjR85ErvIHpbntFQ1MQ8Jqk0ILH2/qQdlQ==",
+      "path": "gircore.gsk-4.0/0.7.0",
+      "hashPath": "gircore.gsk-4.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Gtk-4.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CUNtwNQNUEvug70ird+LFaH4bhuKMmIygkeAbk6RdP/m1EOycRt2+tX4s/2ImnwRNl5rnWt+PSEeujYUnhka2Q==",
+      "path": "gircore.gtk-4.0/0.7.0",
+      "hashPath": "gircore.gtk-4.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.HarfBuzz-0.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Agiqbvs32egK/XyB3waa54W3qPNgyEqE5laEdjWY8GfzFp5Dxw/pYQJQoNVaNPChQCtMdTKTGP9EdbUiw4FAMQ==",
+      "path": "gircore.harfbuzz-0.0/0.7.0",
+      "hashPath": "gircore.harfbuzz-0.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.Pango-1.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f4kMumRl0rdPaiffNdXXM/vt0FLaHbNG44MYtFK9c+danngo7naIiwizkWJQMUGPFTNglrP/nSgN8mobOiCt3w==",
+      "path": "gircore.pango-1.0/0.7.0",
+      "hashPath": "gircore.pango-1.0.0.7.0.nupkg.sha512"
+    },
+    "GirCore.PangoCairo-1.0/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cgSLsyORj0TxBZVchzfdu8mp7kZXoUwAfkbKMoKSDhgo/HVmaOHulXZZU5iWU6PZ9Bvzk+ks3lSyjDHCuK+IrQ==",
+      "path": "gircore.pangocairo-1.0/0.7.0",
+      "hashPath": "gircore.pangocairo-1.0.0.7.0.nupkg.sha512"
+    },
+    "Markdig/0.44.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X+CYMjcUnh/yO24wOSQxVFLiGqWrrtXJ5M7toHiM1Zk4Fg9UMLN5fkaq6FSOWH+mIprsHHgDMlq3MJhmrXalhg==",
+      "path": "markdig/0.44.0",
+      "hashPath": "markdig.0.44.0.nupkg.sha512"
+    },
+    "Microsoft.Data.Sqlite.Core/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/8ubtRdyED4qyxmL1CAu3UZZUEgc9l0dPCItW5tlOkYlKOb3QNhjGuEeb7uTKAqm8L7kwFOx1fCsndiylrzZAg==",
+      "path": "microsoft.data.sqlite.core/10.0.2",
+      "hashPath": "microsoft.data.sqlite.core.10.0.2.nupkg.sha512"
+    },
+    "Microsoft.Toolkit.Uwp.Notifications/7.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-A1dglAzb24gjehmb7DwGd07mfyZ1gacAK7ObE0KwDlRc3mayH2QW7cSOy3TkkyELjLg19OQBuhPOj4SpXET9lg==",
+      "path": "microsoft.toolkit.uwp.notifications/7.1.3",
+      "hashPath": "microsoft.toolkit.uwp.notifications.7.1.3.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1G4BdeFwc8E95MpwtR7pO4rEh2YCG/o5gqcOszdQRGrWX1ayHTZtho3xPuYZTbBxKb/3kQHjL3b4nQeNGvbM9g==",
+      "path": "microsoft.win32.systemevents/10.0.2",
+      "hashPath": "microsoft.win32.systemevents.10.0.2.nupkg.sha512"
+    },
+    "Nickvision.Desktop/2026.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mGdyUgPzrHP1jMldjKaX8eOe2jdvafa7vmcTNCh09MyefbtdJzO06T7XXox+vrxE6T7Ro2odIn6dqjKz7rb4+Q==",
+      "path": "nickvision.desktop/2026.2.2",
+      "hashPath": "nickvision.desktop.2026.2.2.nupkg.sha512"
+    },
+    "Nickvision.Desktop.GNOME/2026.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ewdMJ2mcQKRK4YNHsTnqs/NFimTbjZ1CL1hgmKpByvYeqeRzQRqszDOY8oHxEtANtdoUJ5IyeFoYpoAROq//Cw==",
+      "path": "nickvision.desktop.gnome/2026.2.0",
+      "hashPath": "nickvision.desktop.gnome.2026.2.0.nupkg.sha512"
+    },
+    "Octokit/14.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jGOuTH1l+TCpJH+fwYOp7USzHDuGfN1jKbLz3J2COwyn+wL08eynvpnM6rY2qkzIEXum3PN2p2QkP3BW/p9Qcw==",
+      "path": "octokit/14.0.0",
+      "hashPath": "octokit.14.0.0.nupkg.sha512"
+    },
+    "SQLitePCLRaw.bundle_e_sqlcipher/2.1.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NFuxa/rD3Ah88jbFOgsoUjuWcLiBkj3iqgO2gJXola9NtjtCTRI3HMQtVjQDnrhCvdBOAJ4RqbwnqoEMLht8GQ==",
+      "path": "sqlitepclraw.bundle_e_sqlcipher/2.1.11",
+      "hashPath": "sqlitepclraw.bundle_e_sqlcipher.2.1.11.nupkg.sha512"
+    },
+    "SQLitePCLRaw.core/2.1.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PK0GLFkfhZzLQeR3PJf71FmhtHox+U3vcY6ZtswoMjrefkB9k6ErNJEnwXqc5KgXDSjige2XXrezqS39gkpQKA==",
+      "path": "sqlitepclraw.core/2.1.11",
+      "hashPath": "sqlitepclraw.core.2.1.11.nupkg.sha512"
+    },
+    "SQLitePCLRaw.lib.e_sqlcipher/2.1.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Cg6UPeDbH8jyaOs1vqXYIgeewH0wYrBnmbC5Ml3GYBo+GKzNmyxrWSO52JV68bfB7Addt/PZLMekJV1RH2ftWQ==",
+      "path": "sqlitepclraw.lib.e_sqlcipher/2.1.11",
+      "hashPath": "sqlitepclraw.lib.e_sqlcipher.2.1.11.nupkg.sha512"
+    },
+    "SQLitePCLRaw.provider.e_sqlcipher/2.1.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5L7YXWtPzKYHeXBHmj63QsHbLQmy0SYvhQp3xWA2yzSq1SvlnGFViveLfUDr/GEmePrqzXQ9tOJG9iQnFspfBA==",
+      "path": "sqlitepclraw.provider.e_sqlcipher/2.1.11",
+      "hashPath": "sqlitepclraw.provider.e_sqlcipher.2.1.11.nupkg.sha512"
+    },
+    "System.CodeDom/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eih1MnL4tnSjHUhzae0dmpu50Sm0s54faHZc8yhzYfmubAubkBIIulYYN28fasD1m41mhl6Cenhs9/F0aLv3FA==",
+      "path": "system.codedom/10.0.2",
+      "hashPath": "system.codedom.10.0.2.nupkg.sha512"
+    },
+    "System.Drawing.Common/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nCq8jeGD4vWaUjX3nGaDMKYqfFPposw2f4KCFnuY5Rt3NhK6zMZ/c0a52a3TZK/nnkCJfyQMwb+POKwAnZexZw==",
+      "path": "system.drawing.common/10.0.2",
+      "hashPath": "system.drawing.common.10.0.2.nupkg.sha512"
+    },
+    "System.Management/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eFftuy3i844lVKCb4lJvvjKfcvPVcW8KrAdSaIOcRL42/Fisj46hwUs8Bky+4avzMe5Snm5t7aSayOI1mybYXg==",
+      "path": "system.management/10.0.2",
+      "hashPath": "system.management.10.0.2.nupkg.sha512"
+    },
+    "Tmds.DBus/0.90.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UGwvGGrAO/kS1/XZaYZNzF++GclfmlgxvhFRwflQOe/BLsoU2nNbKJGqA43C/UpeTb8B6GSm/RgaP3rxqGuvww==",
+      "path": "tmds.dbus/0.90.2",
+      "hashPath": "tmds.dbus.0.90.2.nupkg.sha512"
+    },
+    "Vanara.Core/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZkNqEAaSek0dBGWW3CKL/uvnhdQpLS6UcTZc6d1K8qjsPJb8iIAKbJnXIPz8CJGQJuO7dnaOXh28GC5B5FW5Qw==",
+      "path": "vanara.core/5.0.0",
+      "hashPath": "vanara.core.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.ComCtl32/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uG+w7v7JoIxnxZ/IjRiGSXIOPDRwNohfzqG4RLFNobm7/l482yuBW435ZW2d74DFPmo5khVg35tcJ9zlWSBBsg==",
+      "path": "vanara.pinvoke.comctl32/5.0.0",
+      "hashPath": "vanara.pinvoke.comctl32.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Cryptography/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lbwr4KzH24+uLCxJR1bmTLioeaJStrP73y2MUSiADrPPuw9sNNPowXD6nosaCwBsuLAO7TmIuH3ho3nKbJHZGg==",
+      "path": "vanara.pinvoke.cryptography/5.0.0",
+      "hashPath": "vanara.pinvoke.cryptography.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Gdi32/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/cdsdRvIPuDUa1V9vrA1sQyZU1eXZMHbYG424a3cG7esJXxdUq5FEsruPlSSPBh/ccTTkD0DR0MPPMMDxifAuA==",
+      "path": "vanara.pinvoke.gdi32/5.0.0",
+      "hashPath": "vanara.pinvoke.gdi32.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Kernel32/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5soUmdcX0zIOiwmfj4UG+kl4IzYfSUsyuZ3u3W6Eee1mO5oyxJjMD1/lFvnusFbmbJozbVm88SKQNL/xgQISdw==",
+      "path": "vanara.pinvoke.kernel32/5.0.0",
+      "hashPath": "vanara.pinvoke.kernel32.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Ole/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bnaCMfGGQK+q0E+WZdXwDocxUAIwTz131GjtIh6EFmFMaqOYU/x4vitH5GZMPQv0aXIp/u285oPV2vEHorhpUw==",
+      "path": "vanara.pinvoke.ole/5.0.0",
+      "hashPath": "vanara.pinvoke.ole.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.PowrProf/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0nfDRtH7sPSMMZRzBi5ymGh168nI76c3821TuGEvjIcSdgEBSsjXmpu20FtR+D/tROK+b1NjtLLfqYJzzjFVJg==",
+      "path": "vanara.pinvoke.powrprof/5.0.0",
+      "hashPath": "vanara.pinvoke.powrprof.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Rpc/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PWjKneQ8VRySz7f4XZ8vWpOW8hYpA0vxz77nEi6ESB5X6d8hXcVa7b0oYSF29WZlF7JVhNivF4huq4qrbfIhgg==",
+      "path": "vanara.pinvoke.rpc/5.0.0",
+      "hashPath": "vanara.pinvoke.rpc.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Security/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-d7o+pwDJLYywQABrmLddlluFLZo47eYlAjez1p/BTthnkyFLRwKpnEqeEZD0vQEOPW/AUpwwViUtsbQK2AryXg==",
+      "path": "vanara.pinvoke.security/5.0.0",
+      "hashPath": "vanara.pinvoke.security.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Shared/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i+KIkC0bL4v7Se7aXIVihjd9aqhMd5WbkaRkg6mbCbnMgIGWNh/X7KyO4JcOwqkhfY6nEsmzYtuTAXQkP2Kmog==",
+      "path": "vanara.pinvoke.shared/5.0.0",
+      "hashPath": "vanara.pinvoke.shared.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.Shell32/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iAKGRI0YN7ZCHNvsg0w0pgw0zgw9XawHTDilTridCWSE87F0VKEeitgS5ADzef6XJVLMPMPWR3o6A64ns7vYfg==",
+      "path": "vanara.pinvoke.shell32/5.0.0",
+      "hashPath": "vanara.pinvoke.shell32.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.ShlwApi/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-upFMwRrDPtsVzWVks/UkEXh3gdLOrmQ9l8BneuO2V5Ap4QDsmh8ye+zf/OkvNXIfKqGn+yhCL7VnWQbNF9FLRg==",
+      "path": "vanara.pinvoke.shlwapi/5.0.0",
+      "hashPath": "vanara.pinvoke.shlwapi.5.0.0.nupkg.sha512"
+    },
+    "Vanara.PInvoke.User32/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AuvFBdXbWQtAYR8+HYdU3u5agN5+GNbCeouS4PJOEIL/GNmVuARdlx4t5zB9At+7kWEPiHjff/mALyQJwJIuzA==",
+      "path": "vanara.pinvoke.user32/5.0.0",
+      "hashPath": "vanara.pinvoke.user32.5.0.0.nupkg.sha512"
+    },
+    "Nickvision.Parabolic.Shared/2026.2.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

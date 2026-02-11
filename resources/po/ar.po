@@ -1,0 +1,3023 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-11 09:06+0800\n"
+"PO-Revision-Date: 2026-02-09 09:09+0000\n"
+"Last-Translator: Muhammed Al-Basha "
+"<mu7basha@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Arabic <https://hosted.weblate.org/projects/nickvision-tube-"
+"converter/app/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 5.16-dev\n"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:27
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:103
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:57
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:84
+msgid "Add Download"
+msgstr "أضف تنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:40
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:58
+msgid "Discover"
+msgstr "اكتشف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:50
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:62
+msgid "Media URL"
+msgstr "رابط الوسائط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:55
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:242
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:64
+msgid "Select Batch File"
+msgstr "اختر ملف دُفعة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:62
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:65
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:66
+msgid "Use Authentication"
+msgstr "استخدم الاستيثاق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:67
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:67
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:32
+msgid "Credential"
+msgstr "بيانات إعتماد"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:71
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:51
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:68
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:38
+msgid "Username"
+msgstr "اسم المستخدم"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:75
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:55
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:70
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:40
+msgid "Password"
+msgstr "كلمة السر"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:80
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:72
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:73
+msgid "Download Immediately"
+msgstr "نزّل فورًا"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:81
+msgid ""
+"Media will be downloaded based off of previously configured options and "
+"sensible defaults. Options will not be shown"
+msgstr ""
+"الوسائط ستُحمَل بناءً على الخيارات المعدَّلة مسبقًا والخيارات الافتراضية المنطقية. "
+"لن تُعرض الخيارات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:89
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:160
+msgid "Discovering Media"
+msgstr "الوسائط تُستكشف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:97
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:76
+msgid "This may take some time..."
+msgstr "قد يستغرق بعض الوقت..."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:106
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:267
+msgid "Configure"
+msgstr "اضبط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:120
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:138
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:281
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:299
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:211
+msgid "Download"
+msgstr "حمّل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:148
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:309
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:11
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:24
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:79
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:104
+msgid "General"
+msgstr "عام"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:153
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:82
+msgid "File Name"
+msgstr "أسم الملف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:159
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:367
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:83
+msgid "Revert to Title"
+msgstr "استعادة الاسم"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:166
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:314
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:84
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:108
+msgid "Save Folder"
+msgstr "مجلد الحفظ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:173
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:321
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:438
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:467
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:85
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:109
+msgid "Select Save Folder"
+msgstr "اختر مجلد الحفظ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:182
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:330
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:110
+msgid "File Type"
+msgstr "نوع الملف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:183
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:331
+msgid "Generic types do not support embedding thumbnails and subtitles."
+msgstr "الأنواع العامة لا تدعم طمر المصغرات والترجمات."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:187
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:89
+msgid "Video Format"
+msgstr "صيغة الفيديو"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:191
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:90
+msgid "Audio Format"
+msgstr "صيغة الصوت"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:198
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:390
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:106
+msgid "Subtitles"
+msgstr "الترجمات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:202
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:394
+msgid "Available Subtitles"
+msgstr "الترجمات المتاحة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:210
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:371
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:403
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:94
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:116
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:126
+msgid "Deselect All"
+msgstr "ألغِ تحديد الكل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:217
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:378
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:410
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:93
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:115
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:125
+msgid "Select All"
+msgstr "تحديد الكل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:229
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:422
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:107
+msgid "Advanced"
+msgstr "متقدِّمة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:233
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:350
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:426
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:12
+msgid "Options"
+msgstr "خيارات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:236
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:433
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:96
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:130
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:131
+msgid "Split into Files by Chapters"
+msgstr "قسّم لملفات حسب الفصول"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:240
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:437
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:97
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:98
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:132
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:133
+msgid "Export Description to File"
+msgstr "صدّر الوصف لملف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:244
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:441
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:99
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:100
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:134
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:135
+msgid "Exclude from History"
+msgstr "استثنى من السجل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:248
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:445
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:136
+msgid "Post Processor Argument"
+msgstr "معطيات ما بعد المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:249
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:446
+msgid "Arguments are configurable in Preferences"
+msgstr "المعطيات تُعدَّل في التفضيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:253
+#: Nickvision.Parabolic.Shared/Models/MediaSelectionItem.cs:27
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:102
+msgid "Start Time"
+msgstr "وقت البدء"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:257
+#: Nickvision.Parabolic.Shared/Models/MediaSelectionItem.cs:31
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:103
+msgid "End Time"
+msgstr "وقت النهاية"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:335
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:113
+msgid "Suggested Video Resolution"
+msgstr "دقة الفيديو المقترحة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:339
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:114
+msgid "Suggested Audio Bitrate"
+msgstr "‬بتات الصوت المقترح"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:346
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:105
+msgid "Items"
+msgstr "عناصر"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:353
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:117
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:118
+msgid "Reverse Download Order"
+msgstr "اعكس ترتيب التنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:357
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:119
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:120
+msgid "Number Titles"
+msgstr "ترقيم العناوين"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:358
+msgid ""
+"Numbering will be applied to titles of selected items in succession on "
+"download"
+msgstr "ترقيم العناوين سيطبق للعناصر المحدَّدة على التوالي أثناء التنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:363
+msgid "Available Items"
+msgstr "العناصر المتاحة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:395
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:127
+msgid ""
+"Note: Some playlist items may not contain subtitles for a selected language."
+msgstr "ملاحظة: بعض عناصر قائمة التشغيل قد لا تحتوي على ترجمات للغة المختارة."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:429
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:128
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:129
+msgid "Export M3U Playlist File"
+msgstr "صدّر لملف قائمة تشغيل M3U"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:58
+msgid "View Log"
+msgstr "عرض السجل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:75
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:179
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:44
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:154
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:83
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:45
+msgid "Stop"
+msgstr "توقف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:99
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:109
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:46
+msgid "Play"
+msgstr "تشغيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:107
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:74
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:47
+msgid "Open"
+msgstr "شغّل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:119
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:48
+msgid "Retry"
+msgstr "أعد المحاولة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:142
+msgid "Copy Log to Clipboard"
+msgstr "انسخ السجل للحافظة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:41
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:6
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:33
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:72
+msgid "History"
+msgstr "السجل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:15
+msgid "Sort By"
+msgstr "فرز حسب"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:23
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:35
+msgid "Newest"
+msgstr "الأحدث"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:36
+msgid "Oldest"
+msgstr "الأقدم"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:36
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:37
+msgid "Save Length"
+msgstr "مدة الحفظ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:51
+msgid "Clear All"
+msgstr "مسح الكل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:85
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:25
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:73
+msgid "Keyring"
+msgstr "حلقة المفاتيح"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:12
+msgid "Credentials"
+msgstr "بيانات الاعتماد"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:17
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:43
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:394
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:100
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:273
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:26
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:58
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:127
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:182
+msgid "Add"
+msgstr "أضف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:43
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:419
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:34
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:130
+msgid "Name"
+msgstr "الاسم"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:36
+msgid "URL"
+msgstr "الرابط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/LoadingDialog.blp:5
+msgid "Loading"
+msgstr "جارٍ التحميل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:9
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:9
+msgid "Preferences"
+msgstr "التفضيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:10
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:14
+msgid "Keyboard Shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:11
+msgid "About Parabolic"
+msgstr "حول بارابولك"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:17
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:91
+msgid "Stop All Remaining"
+msgstr "أوقف كل المتبقي"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:18
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:92
+#, fuzzy
+msgid "Retry All Failed"
+msgstr "إعادة المحاولة فشلت"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:22
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:93
+msgid "Clear All Queued"
+msgstr "امحِ تنزيلات قائمة الانتظار"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:23
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:94
+msgid "Clear All Completed"
+msgstr "امحِ التنزيلات المكتملة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:52
+msgid "Main Menu"
+msgstr "القائمة الرئيسية"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:61
+msgid "Updater"
+msgstr "المحدِّث"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:99
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:82
+msgid "Download Media"
+msgstr "نزّل الوسائط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:100
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:83
+msgid "Add a video, audio, or playlist URL to start downloading"
+msgstr "أضف رابط مقطع، صوت، أو قائمة تشغيل لبدء التنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:133
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:87
+msgid "All"
+msgstr "الكل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:138
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:189
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:67
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:161
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:88
+msgid "Running"
+msgstr "جاري التشغيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:143
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:90
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:61
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:89
+msgid "Queued"
+msgstr "في قائمة الانتظار"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:148
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:90
+msgid "Completed"
+msgstr "مكتمل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:159
+#, fuzzy
+msgid "Manage Download"
+msgstr "التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:183
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:95
+#, fuzzy
+msgid "No Downloads"
+msgstr "التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:184
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:96
+#, fuzzy
+msgid "There are no downloads of this type"
+msgstr "عندما تنتهي كلِّ التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:15
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:30
+msgid "User Interface"
+msgstr "واجهة المستخدم"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:18
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:34
+msgid "Theme"
+msgstr "مظهر"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:27
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:36
+msgid "Translation Language"
+msgstr "لغة الترجمة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:37
+#, fuzzy
+msgid "An application restart is required for a change to take effect"
+msgstr "إعادة تشغيل التطبيق مطلوبة لتطبيق التغيير"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:37
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:39
+#, fuzzy
+msgid "Receive Preview Updates"
+msgstr "استقبل تحديثات تطبيق تجريبي"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:38
+msgid "Update dependencies, such as yt-dlp, to beta versions"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:43
+msgid "Prevent Suspend"
+msgstr "منع التعليق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:48
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:44
+msgid "Prevent the computer from sleeping while downloads are running"
+msgstr "امنع الحاسوب من النوم أثناء تشغيل التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:57
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:47
+msgid "Download History Length"
+msgstr "طول سجل التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:58
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:48
+msgid "The amount of time to keep past downloads in the app's history"
+msgstr "مدة الاحتفاظ بالتنزيلات السابقة في سجل التطبيق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:68
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:85
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:31
+msgid "Downloads"
+msgstr "التنزيلات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:71
+msgid "Max Number of Running Downloads"
+msgstr "الحد الأقصى لعدد التنزيلات قيد التشغيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:87
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:51
+msgid "Overwrite Existing Files"
+msgstr "أُكتُب فوق الملفات الموجودة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:96
+msgid "Limit Filename Characters"
+msgstr "الحد من أحرف اسم المِلَفّ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:97
+#, fuzzy
+msgid "Restrict characters in filenames to those supported only by Windows"
+msgstr "يقتصر استخدام الأحرف في أسماء الملفات على ماتدعمه ويندوز فقط."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:106
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:54
+msgid "Include Media Id in Title"
+msgstr "ضمّن معرّف الوسائط في العنوان"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:107
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:55
+#, fuzzy
+msgid "Add the media's id to its default title"
+msgstr "سيُرفِق (بارا-بوليك) هوية الملف المرئي بإسمها الإفتراضي."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:116
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:58
+msgid "Include Auto-Generated Subtitles"
+msgstr "أضف الترجمة التلقائية"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:117
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:59
+msgid ""
+"Show auto-generated subtitles to download in addition to available subtitles"
+msgstr "أظهر الترجمة التلقائية للتنزيل بالإضافة إلى الترجمات المتاحة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:126
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:62
+msgid "Preferred Video Codec"
+msgstr "ترميز الفيديو المفضل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:127
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:63
+msgid ""
+"Prefer this codec when parsing video formats to show available to download"
+msgstr ""
+"فضّل استخدام هذا الكوديك عند تحليل تنسيق الفيديو لعرض ما هو متاح للتنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:136
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:65
+msgid "Preferred Audio Codec"
+msgstr "ترميز الصوت المفضل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:137
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:66
+msgid ""
+"Prefer this codec when parsing audio formats to show available to download"
+msgstr "فضّل استخدام هذا الكوديك عند تحليل تنسيق الصوت لعرض ما هو متاح للتنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:146
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:68
+msgid "Preferred Subtitle Format"
+msgstr "تفضيل صيغة الترجمة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:147
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:69
+msgid "Prefer this subtitle file format when downloading"
+msgstr "فضّل هذا التنسيق لملفات الترجمة عند التنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:158
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:162
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:32
+msgid "Downloader"
+msgstr "المُنزّل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:165
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:71
+msgid "Use Part Files"
+msgstr "استخدم ملف الدفعات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:166
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:72
+msgid ""
+"Download media in separate .part files instead of directly into the output "
+"file"
+msgstr ""
+"ستُنزّل الوسائط في ملفات .part منفصلة بدلًا من تحميلها مباشرة في ملف الإخراج"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:175
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:75
+msgid "Use SponsorBlock for YouTube"
+msgstr "استخدم اضافة \"SponsorBlock\" لليوتيوب"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:176
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:76
+msgid "Try to remove sponsored segments from videos"
+msgstr "حاول إزالة الجزئيات الإعلانية من الفيديوهات"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:185
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:79
+msgid "Limit Download Speed"
+msgstr "تقييد سرعة التنزيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:190
+msgid "Speed Limit (KiB/s)"
+msgstr "حدّ السرعة (كيلوبايت/ث)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:208
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:83
+msgid "Proxy URL"
+msgstr "رابط الوكيل"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:217
+msgid "Cookies File"
+msgstr "مِلَفّ تعريف الارتباط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:228
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:244
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:88
+msgid "Select Cookies File"
+msgstr "إختر ملف تعريف الارتباط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:237
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:87
+msgid "Clear Cookies File"
+msgstr "إحذف ملف تعريف الارتباط"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:246
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:89
+msgid "Cookies from Browser"
+msgstr "معرّفات الإرتباط من المتصفح"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:256
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:91
+msgid "aria2c"
+msgstr "aria2c"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:257
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:93
+msgid ""
+"An alternative downloader that may be faster in some regions compared to yt-"
+"dlp's native downloader"
+msgstr "مُنزّل بديل قد يكون أسرع في بعض المناطق مقارنة بالمُنزّل الأصلي لـ yt-dlp"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:260
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:92
+msgid "Use aria2c"
+msgstr "إستخدم aria2c"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:269
+msgid "Max Connections Per Server (-x)"
+msgstr "أقصى عدد إتصالات لكل خادم (x-)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:286
+msgid "Minimum Split Size (-k)"
+msgstr "أصغر حجم تقسيمات (k-)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:287
+#, fuzzy
+msgid "The minimum size of which to split a file (in MiB)"
+msgstr "أصغر حجم تقسيم للملف (بالميجابايت)."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:306
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:310
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:33
+msgid "Converter"
+msgstr "محوّل الصيغة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:313
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:100
+msgid "Embed Metadata"
+msgstr "دمج بيانات الوصف"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:323
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:103
+msgid "Remove Source Data"
+msgstr "أزل بيانات المصدر"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:324
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:104
+#, fuzzy
+msgid "Clear metadata fields containing identifying download information"
+msgstr ""
+"في حال التمكين، سيقوم (بارا-بوليك) بمسح خانات البيانات الوصفيّة المحتوية على "
+"معلومات تحديد التحميل."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:334
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:107
+msgid "Embed Thumbnails"
+msgstr "دمج صورة العرض"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:335
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:108
+#, fuzzy
+msgid ""
+"If the file type does not support embedding, the thumbnail will be written "
+"to a separate image file"
+msgstr "إن لم يدعم نوع الملف هذا الدمج، صورة العرض ستُكتب كصورة مُستقلّة."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:345
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:111
+msgid "Crop Audio Thumbnails"
+msgstr "قص صور الصوتيات المصغرة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:346
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:112
+#, fuzzy
+msgid "Crop thumbnails of audio files to squares"
+msgstr "سيقوم (بارا-بوليك) بقص صور المقاطع الصوتية المصغرة لصورة مربعة."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:356
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:115
+msgid "Embed Chapters"
+msgstr "دمج الفصول"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:365
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:118
+msgid "Embed Subtitles"
+msgstr "دمج الترجمة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:366
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:119
+#, fuzzy
+msgid ""
+"If disabled or if embedding is not supported, downloaded subtitles will be "
+"saved to separate files"
+msgstr "إن أُطفِئ الدمج أو لم يُدعم، الترجمة المُحمّلة ستُحفظ كملف مستقل."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:375
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:122
+#, fuzzy
+msgid "FFmpeg Threads"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:376
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:123
+#, fuzzy
+msgid "Limit the number of threads used by ffmpeg"
+msgstr "سيحُد (بارا-بوليك) من عدد المسارات التي يستخدمها ffmpeg."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:387
+#, fuzzy
+msgid "Postprocessing Arguments"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:388
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:126
+#, fuzzy
+msgid "Arguments will be shown for selection in the add download dialog"
+msgstr "برنامج (بارا-بوليك) سيمنع خمول حاسوبك أثناء عمليات التحميل."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:390
+#, fuzzy
+msgid "Add Postprocessing Argument"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:404
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:128
+msgid "Argument"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:423
+#, fuzzy
+msgid "Post Processor"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:427
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:133
+msgid "Executable"
+msgstr "قابل للتنفيذ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:431
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:134
+msgid "Args"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:6
+msgctxt "Shortcut"
+msgid "Application"
+msgstr "تطبيق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:19
+#, fuzzy
+msgid "About Application"
+msgstr "التطبيق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:24
+msgid "Quit"
+msgstr "أغلق"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:30
+#, fuzzy
+msgid "Folder"
+msgstr "افتح مجلدًّا"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:33
+#, fuzzy
+msgid "Open Folder"
+msgstr "مجلد الحفظ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:38
+#, fuzzy
+msgid "Close Folder"
+msgstr "موقع الحفظ"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:95
+msgid "Starting"
+msgstr "البداية"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:100
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:166
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:167
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:141
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:142
+msgid "Unknown"
+msgstr "غير معروف"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:122
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:128
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:258
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:301
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:106
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:264
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:198
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:261
+msgid "Error"
+msgstr "خطأ"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:130
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:102
+msgid "Success"
+msgstr "نجاح"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:139
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:111
+msgid "Paused"
+msgstr "تم الإيقاف بشكل مؤقت"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:142
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:114
+msgid "Resume"
+msgstr "إستأنف"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:156
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:127
+msgid "Processing"
+msgstr "جاري المعالجة"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:160
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:133
+#, csharp-format
+msgid "Sleeping for {0}"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:164
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:139
+#, fuzzy, csharp-format
+msgid "{0}% Complete • {1} • {2} Remaining"
+msgstr "{} • {}"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:196
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:170
+msgid "Stopped"
+msgstr "تم التوقف"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:244
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:246
+msgid "TXT Files (*.txt)"
+msgstr "ملفات نصية (*.txt)"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:312
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:405
+msgid "No Subtitles Available"
+msgstr "لا توجد ترجمة متوفرة"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:390
+msgid "Properties"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:74
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:78
+#, fuzzy
+msgid "Clear All History?"
+msgstr "مسح السجل"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:74
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:79
+#, fuzzy
+msgid ""
+"Are you sure you want to clear all download history? This action is "
+"irreversible"
+msgstr "هل أنت متأكد أنك تريد حذف هذه البيانات؟"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:75
+#, fuzzy
+msgid "Clear"
+msgstr "مسح"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:76
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:155
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:335
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:59
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:162
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:212
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:33
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:129
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:104
+msgid "Download Again"
+msgstr "حمّل مجدداً"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:115
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:71
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:154
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:206
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:334
+msgid "Delete"
+msgstr "حذف"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:121
+#, fuzzy, csharp-format
+msgid "Downloaded On: {0}"
+msgstr "يُنزل {}%"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:132
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:54
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:56
+#, fuzzy
+msgid "No History"
+msgstr "سجل التحميل"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:66
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:147
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:201
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:327
+msgid "Edit"
+msgstr "تعديل"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:86
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:28
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:30
+msgid "No Credentials"
+msgstr "لا يوجد بيانات توثيق"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:129
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:302
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:108
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:200
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:263
+msgid "OK"
+msgstr "حسنًا"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:153
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:124
+msgid "Delete Credential?"
+msgstr "حذف بيانات الاعتماد؟"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:153
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:125
+#, fuzzy
+msgid ""
+"Are you sure you want to delete this credential? This action is irreversible"
+msgstr "هل أنت متأكد أنك تريد حذف هذه البيانات؟"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:165
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:114
+msgid "Don't show this message again"
+msgstr "لا تعرض هذه الرسالة مجدداً"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:166
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:118
+msgid "Legal Copyright Disclaimer"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:166
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:127
+msgid ""
+"Videos on YouTube and other sites may be subject to DMCA protection. The "
+"authors of Parabolic do not endorse, and are not responsible for, the use of "
+"this application in means that will violate these laws."
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:167
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:133
+msgid "I understand"
+msgstr "فهمت"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:179
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:148
+#, fuzzy
+msgid "Recover Downloads?"
+msgstr "استعادة التنزيلات المعطلة؟"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:179
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:149
+#, fuzzy
+msgid ""
+"There are downloads available to recover from when Parabolic crashed. Would "
+"you like to download them again?"
+msgstr ""
+"توجد تنزيلات متاحة للاستعادة عندما تعطل Parabolic. ستحاول Parabolic تنزيلها "
+"مرة أخرى."
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:180
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:211
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:126
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:150
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:182
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:224
+msgid "Yes"
+msgstr "نعم"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:181
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:212
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:127
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:151
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:183
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:225
+msgid "No"
+msgstr "لا"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:210
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:181
+#, fuzzy
+msgid ""
+"There are downloads still in progress. Would you like to stop them and exit?"
+msgstr "هناك تنزيلات قيد التقدم. سيؤدي الخروج إلى إيقاف جميع التنزيلات."
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:240
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:93
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:246
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:252
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:245
+msgid "Update"
+msgstr "تحديث"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:245
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:364
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:406
+#, fuzzy, csharp-format
+msgid "Downloading update: {0}%"
+msgstr "ينزل التحديث"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:255
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:258
+msgid "Details"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:260
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:22
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:275
+msgid "Close"
+msgstr "أغلق"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:410
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:77
+msgid "GitHub Repo"
+msgstr "مستودع \"GitHub\""
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:134
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:263
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:157
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:213
+msgid "No file selected"
+msgstr "لم يتم تحديد ملف"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:221
+msgid "No Arguments"
+msgstr "لا معطيات"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:333
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:222
+msgid "Delete Argument?"
+msgstr "حذف المعطيات؟"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:333
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:223
+#, fuzzy
+msgid ""
+"Are you sure you want to delete this post-processor argument? This action is "
+"irreversible"
+msgstr "أمتأكد أنك تريد حذف هذه المعطية؟"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:47
+msgid "Use manual credential"
+msgstr "استخدم بيانات التحقق بشكل يدوي"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:59
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:61
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:73
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:96
+#: Nickvision.Parabolic.Shared/Models/Format.cs:322
+#: Nickvision.Parabolic.Shared/Models/Format.cs:323
+msgid "None"
+msgstr "لا شيء"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:125
+msgid "An error occurred while adding playlist downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:181
+msgid "An error occurred while adding the single download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:197
+msgid "No media was found at the provided URL"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:226
+#: Nickvision.Parabolic.Shared/Models/Format.cs:320
+#: Nickvision.Parabolic.Shared/Models/Format.cs:321
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:32
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:74
+msgid "Worst"
+msgstr "الأسوأ"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:227
+#: Nickvision.Parabolic.Shared/Models/Format.cs:318
+#: Nickvision.Parabolic.Shared/Models/Format.cs:319
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:28
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:70
+msgid "Best"
+msgstr "الأفضل"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:241
+msgid "Video (Generic)"
+msgstr "فيديو (عام)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:242
+msgid "MP4 (Video)"
+msgstr "MP4 (فيديو)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:243
+msgid "WEBM (Video)"
+msgstr "WEBM (فيديو)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:244
+msgid "MKV (Video)"
+msgstr "MKV (فيديو)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:245
+msgid "MOV (Video)"
+msgstr "MOV (فيديو)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:246
+msgid "AVI (Video)"
+msgstr "AVI (فيديو)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:248
+msgid "Audio (Generic)"
+msgstr "صوت (عام)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:249
+msgid "MP3 (Audio)"
+msgstr "MP3 (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:250
+msgid "M4A (Audio)"
+msgstr "M4A (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:251
+msgid "OPUS (Audio)"
+msgstr "OPUS (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:252
+msgid "FLAC (Audio)"
+msgstr "FLAC (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:253
+msgid "WAV (Audio)"
+msgstr "WAV (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:254
+msgid "OGG (Audio)"
+msgstr "OGG (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:275
+msgid "An error occurred while discovering media"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:34
+#, fuzzy
+msgid "A credential with that name already exists"
+msgstr "هناك بيانات اعتماد بهذا الاسم موجودة بالفعل."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:38
+#, fuzzy
+msgid "The name of the credential cannot be empty"
+msgstr "اسم بيانات الاعتماد لا يمكن أن يكون فارغًا."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:42
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:72
+#, fuzzy
+msgid "Either the credential username or password must be set"
+msgstr "كلا من إسم المستخدم وكلمة المرور لا يجب أن يكونا فارغين."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:68
+#, fuzzy
+msgid "A credential with that name does not exist"
+msgstr "هناك بيانات اعتماد بهذا الاسم موجودة بالفعل."
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:87
+msgid "Parabolic"
+msgstr "بارا-بوليك"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:88
+#, fuzzy
+msgid "Download web video and audio."
+msgstr "تنزيل الفيديو والصوت من الويب"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:90
+msgid "Matrix Chat"
+msgstr "دردشة Matrix"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:92
+#, fuzzy
+msgid "Contributors on GitHub ❤️"
+msgstr "المساهمون في GitHub"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:94
+msgid "Fyodor Sobolev"
+msgstr "فيودور سوبوليف"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:96
+msgid "David Lapshin"
+msgstr "ديفيد لابشين"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:97
+#, fuzzy
+msgid "translation-credits"
+msgstr "حقوق-المترجم"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:273
+#, fuzzy, csharp-format
+msgid "New {0} update available: {1}"
+msgstr "هناك تحديث متاح"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:280
+#, fuzzy, csharp-format
+msgid "New yt-dlp update available: {0}"
+msgstr "تحديث جديد متاح"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:287
+#, fuzzy
+msgid "No update available"
+msgstr "يتوفر تحديث"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:299
+msgid "An error occurred while clearing completed downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:316
+msgid "An error occurred while clearing recoverable downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:332
+msgid "An error occurred while clearing queued downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:365
+msgid "An error occurred while pausing the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:382
+msgid "An error occurred while recovering downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:398
+msgid "An error occurred while resuming the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:415
+msgid "An error occurred while retrying failed downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:431
+msgid "An error occurred while retrying the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:448
+msgid "An error occurred while stopping all downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:464
+msgid "An error occurred while stopping the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:478
+#, fuzzy
+msgid "Unable to download and install the update"
+msgstr "تعذّر تنزيل التحديث وتثبيته"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:487
+#, csharp-format
+msgid "yt-dlp {0} installed successfully"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:491
+#, fuzzy
+msgid "Unable to download and install the yt-dlp update"
+msgstr "تعذّر تنزيل التحديث وتثبيته"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:42
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:109
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:123
+msgid "Any"
+msgstr "أي"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:43
+msgid "FLAC (ALAC)"
+msgstr "FLAC (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:44
+msgid "WAV (AIFF)"
+msgstr "WAV (صوت)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:52
+msgid "System"
+msgstr "نظام"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:62
+msgid "Brave"
+msgstr "متصفح \"بريف\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:63
+msgid "Chrome"
+msgstr "متصفح \"كروم\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:64
+msgid "Chromium"
+msgstr "متصفح \"كروميوم\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:65
+msgid "Edge"
+msgstr "متصفح \"إيدج\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:66
+msgid "Firefox"
+msgstr "متصفح \"فايرفوكس\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:67
+msgid "Opera"
+msgstr "متصفح \"أوبرا\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:68
+msgid "Vivaldi"
+msgstr "متصفح \"فيفالدي\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:69
+msgid "Whale"
+msgstr "متصفح \"ويل\""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:85
+msgid "Never"
+msgstr "أبداً"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:86
+#, fuzzy
+msgid "1 Day"
+msgstr "يوم واحد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:87
+#, fuzzy
+msgid "1 Week"
+msgstr "أسبوع واحد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:88
+#, fuzzy
+msgid "1 Month"
+msgstr "شهر واحد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:89
+#, fuzzy
+msgid "3 Months"
+msgstr "شهر واحد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:90
+#, fuzzy
+msgid "6 Months"
+msgstr "شهر واحد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:91
+msgid "1 Year"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:92
+msgid "Forever"
+msgstr "للأبد"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:117
+msgctxt "Theme"
+msgid "Light"
+msgstr "فاتح"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:118
+msgctxt "Theme"
+msgid "Dark"
+msgstr "داكن"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:119
+msgctxt "Theme"
+msgid "System"
+msgstr "نظام"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:126
+msgid "H.264 (AVC)"
+msgstr "ترميز H.264"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:127
+msgid "H.265 (HEVC)"
+msgstr "ترميز H.265"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:330
+#, fuzzy
+msgid "An argument with that name already exists"
+msgstr "هناك بيانات اعتماد بهذا الاسم موجودة بالفعل."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:334
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:368
+#, fuzzy
+msgid "The name of the argument cannot be empty"
+msgstr "اسم بيانات الاعتماد لا يمكن أن يكون فارغًا."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:338
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:372
+#, fuzzy
+msgid "The arguments of the argument cannot be empty"
+msgstr "اسم بيانات الاعتماد لا يمكن أن يكون فارغًا."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:364
+#, fuzzy
+msgid "An argument with that name does not exist"
+msgstr "هناك بيانات اعتماد بهذا الاسم موجودة بالفعل."
+
+#: Nickvision.Parabolic.Shared/Models/Download.cs:90
+#, fuzzy
+msgid "The file already exists and overwriting is disabled."
+msgstr "خلل: الملف موجود بالفعل والكتابة وخاصية الكتابة فوقه معطلة."
+
+#: Nickvision.Parabolic.Shared/Models/Download.cs:115
+msgid "Starting download..."
+msgstr "جارِ بدء التنزيل..."
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:231
+#: Nickvision.Parabolic.Shared/Models/Format.cs:270
+msgid "Audio Description"
+msgstr "وصف صوتي"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:301
+#, fuzzy, csharp-format
+msgid "{0:0.00} GiB"
+msgstr "{:.2f} جيجابايت"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:305
+#, fuzzy, csharp-format
+msgid "{0:0.00} MiB"
+msgstr "{:.2f} ميغابايت"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:309
+#, fuzzy, csharp-format
+msgid "{0:0.00} KiB"
+msgstr "{:.2f} كيلوبايت"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:313
+#, csharp-format
+msgid "{0:0.00} B"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Models/SubtitleLanguage.cs:49
+#, fuzzy, csharp-format
+msgid "{0} (Auto-generated)"
+msgstr "مُنشأ تلقائيًا"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:21
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:417
+#, fuzzy, csharp-format
+msgid "About {0}"
+msgstr "حول"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:25
+msgid "Changelog"
+msgstr "سجل التغييرات"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:26
+msgid "Debugging"
+msgstr "تصحيح الأعطال"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:27
+msgid "Credits"
+msgstr "الحقوق"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:33
+msgid "Copy Debug Information"
+msgstr "نسخ معلومات التصحيح"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:37
+#, fuzzy, csharp-format
+msgid ""
+"Developers:\n"
+"{0}\n"
+"\n"
+"Designers:\n"
+"{1}\n"
+"\n"
+"Artists:\n"
+"{2}"
+msgstr ""
+"المطورين:\n"
+"{}\n"
+"المصممين:\n"
+"{}\n"
+"الرسامين:\n"
+"{}"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:41
+#, fuzzy, csharp-format
+msgid ""
+"Developers:\n"
+"{0}\n"
+"\n"
+"Designers:\n"
+"{1}\n"
+"\n"
+"Artists:\n"
+"{2}\n"
+"\n"
+"Translators:\n"
+"{3}"
+msgstr ""
+"المطورين:\n"
+"{}\n"
+"المصممين:\n"
+"{}\n"
+"الرسامين:\n"
+"{}"
+
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:43
+msgid "Log"
+msgstr "سجل"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:63
+msgid "Enter media url here"
+msgstr "أدخل رابط الوسائط هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:69
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:39
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:98
+msgid "Enter username here"
+msgstr "أدخل اسم المستخدم هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:41
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:99
+msgid "Enter password here"
+msgstr "أدخل كلمة المرور هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:74
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:87
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:111
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:121
+msgid "Warning"
+msgstr "تحذير"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:75
+msgid ""
+"Parabolic will download media based off of previously configured options and "
+"sensible defaults. Options including save folder, format, and subtitle "
+"selection will not be shown."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:88
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:112
+#, fuzzy
+msgid ""
+"Generic types do not support embedding thumbnails and subtitles. If "
+"necessary, please select a specific type that is known to support embedding "
+"to prevent separate files from being written."
+msgstr ""
+"أنواع الملفات العامة لاتدعم دمج صور العرض والترجمات. \n"
+"يُرجى إختيار نوع ملف داعم للدمج لتجنب حفظ ملفات الترجمة والصور بشكل مستقل "
+"بالتخزين."
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:91
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:123
+#, fuzzy
+msgid "No Subtitles"
+msgstr "الترجمة"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:92
+msgid "No subtitles were found for this media."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:122
+msgid ""
+"Numbering will be applied to titles of selected items in succession on "
+"download."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:124
+msgid "No subtitles were found in this playlist."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:210
+#, fuzzy
+msgid "Configure Download"
+msgstr "التنزيلات"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:34
+msgid "Sort"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:52
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:27
+#, fuzzy
+msgid "Search..."
+msgstr "ابحث"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:53
+msgid "Please wait..."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:55
+#, fuzzy
+msgid "There are no downloads in your history"
+msgstr "عندما تنتهي كلِّ التنزيلات"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:57
+msgid "There are no downloads found with the current filters"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:29
+#, fuzzy
+msgid "There are no credentials in your keyring"
+msgstr "إدارة بيانات الاعتماد في حلقة المفاتيح الخاصة بك."
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:31
+msgid "There are no credentials found with the current filters"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:35
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:131
+msgid "Enter name here"
+msgstr "أدخل الاسم هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:37
+msgid "Enter url here"
+msgstr "أدخل الرابط هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:69
+msgid "Preview"
+msgstr "معاينة"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:70
+msgid "Home"
+msgstr "الرئيسية"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:74
+#, fuzzy
+msgid "Updating"
+msgstr "تحديث"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:75
+msgid "Help"
+msgstr "مساعدة"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:76
+msgid "Check for Updates"
+msgstr "البحث عن تحديثات"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:78
+msgid "Report a Bug"
+msgstr "الإبلاغ عن خطأ"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:79
+msgid "Discussions"
+msgstr "النقاشات"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:29
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:97
+#, fuzzy
+msgid "Credential Required"
+msgstr "التوثيق مطلوب"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:100
+msgid "Submit"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:313
+#, csharp-format
+msgid "A credential is required to continue the download of \"{0}\"."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:40
+msgid "Update Parabolic and dependencies, such as yt-dlp, to beta versions"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:41
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:45
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:52
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:56
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:60
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:77
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:94
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:105
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:109
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:113
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:116
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:120
+msgid "On"
+msgstr "مفعّل"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:42
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:46
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:53
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:57
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:61
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:74
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:78
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:102
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:106
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:110
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:114
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:117
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:121
+msgid "Off"
+msgstr "معطّل"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:50
+msgid "Max Number of Active Downloads"
+msgstr "أقصى عدد للتنزيلات النشطة"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:82
+msgid "Speed Limit"
+msgstr "حد السرعة"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:84
+msgid "Enter proxy url here"
+msgstr "أدخل رابط خادم الوكيل هنا"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:85
+#, fuzzy
+msgid "Cookies from File"
+msgstr "مِلَفّ تعريف الارتباط"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:96
+#, fuzzy
+msgid "Max Connections Per Server"
+msgstr "أقصى عدد إتصالات لكل خادم (x-)"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:97
+msgid "Corresponds to -x option"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:98
+#, fuzzy
+msgid "Minimum Split Size (MiB)"
+msgstr "أصغر حجم تقسيمات (k-)"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:99
+msgid "Corresponds to -k option"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:125
+#, fuzzy
+msgid "Post-Processor Arguments"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:132
+#, fuzzy
+msgid "Post-Processor"
+msgstr "مسارات مابعد المعالجة"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:135
+#, fuzzy
+msgid "Enter args here"
+msgstr "أدخل الرابط هنا"
+
+#, fuzzy, csharp-format
+#~ msgid "{0} • {1}"
+#~ msgstr "{} • {}"
+
+#, fuzzy
+#~ msgid "close"
+#~ msgstr "أغلق"
+
+#, fuzzy, csharp-format
+#~ msgid "{0} downloads remaining"
+#~ msgstr "لا يوجد ما ينزَّل الآن"
+
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "{}"
+#~ msgstr ""
+#~ "خطأ أثناء التحقق من صحة yt-dlp:\n"
+#~ "{}"
+
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "<span font_family='monospace'>{}</span>"
+#~ msgstr ""
+#~ "خطأ أثناء التحقق من صحة yt-dlp:\n"
+#~ "<span font_family='monospace'>{}</span>"
+
+#~ msgid "Error during download validation: {}"
+#~ msgstr "خطأ أثناء التحقق من صحة التنزيل: {}"
+
+#~ msgid "Error attempting to add download: {}"
+#~ msgstr "خطأ في محاولة إضافة التنزيل: {}"
+
+#~ msgid "Recovered {} download"
+#~ msgid_plural "Recovered {} downloads"
+#~ msgstr[0] "استُعد {} تنزيل"
+#~ msgstr[1] "استُعد {} تنزيل"
+#~ msgstr[2] "استُعد {} تنزيل"
+#~ msgstr[3] "استُعد {} تنزيلات"
+#~ msgstr[4] "استُعد {} تنزيل"
+#~ msgstr[5] "استُعد {} تنزيل"
+
+#~ msgid "Error attempting to recover downloads: {}"
+#~ msgstr "خطأ في محاولة استعادة التنزيلات: {}"
+
+#~ msgid "Download Finished"
+#~ msgstr "اكتمل التنزيل"
+
+#~ msgid "{} has finished downloading"
+#~ msgstr "انتهى تنزيل {}"
+
+#~ msgid "Download Failed"
+#~ msgstr "فشل التنزيل"
+
+#~ msgid "{} has finished with an error"
+#~ msgstr "انتهى التحميل مع خطأ {}"
+
+#~ msgid "0 B/s"
+#~ msgstr "0 بايت/ثانية"
+
+#~ msgid "{:.2f} GiB/s"
+#~ msgstr "{:.2f} جيجابايت/ث"
+
+#~ msgid "{:.2f} MiB/s"
+#~ msgstr "{:.2f} ميغابايت/ثانية"
+
+#~ msgid "{:.2f} KiB/s"
+#~ msgstr "{:.2f} كيلوبايت/ثانية"
+
+#~ msgid "{:.2f} B/s"
+#~ msgstr "{:.2f} بايت/ث"
+
+#~ msgid "Unknown time left"
+#~ msgstr "الوقت المتبقي غير معروف"
+
+#~ msgid "0 seconds"
+#~ msgstr "0 ثوانِ"
+
+#~ msgid "{} hour"
+#~ msgid_plural "{} hours"
+#~ msgstr[0] "{} ساعة"
+#~ msgstr[1] "ساعة"
+#~ msgstr[2] "ساعتان"
+#~ msgstr[3] "{} ساعات"
+#~ msgstr[4] "{} ساعة"
+#~ msgstr[5] "{} ساعة"
+
+#~ msgid "{} and "
+#~ msgstr "{} و "
+
+#~ msgid "{} minute"
+#~ msgid_plural "{} minutes"
+#~ msgstr[0] "ال"
+#~ msgstr[1] "دقيقة"
+#~ msgstr[2] "دقيقتان"
+#~ msgstr[3] "{} دقائق"
+#~ msgstr[4] "{} دقيقة"
+#~ msgstr[5] "{} دقيقة"
+
+#~ msgid "{} second"
+#~ msgid_plural "{} seconds"
+#~ msgstr[0] "لا ثانية"
+#~ msgstr[1] "ثانية"
+#~ msgstr[2] "ثانيتان"
+#~ msgstr[3] "{} ثوانٍ"
+#~ msgstr[4] "{} ثانية"
+#~ msgstr[5] "{} ثانية"
+
+#~ msgid "{:.2f} B"
+#~ msgstr "{:.2f} بايت"
+
+#~ msgid "Unable to download yt-dlp update"
+#~ msgstr "تعذّر تنزيل تحديث yt-dlp"
+
+#~ msgid "Validate"
+#~ msgstr "تأكيد"
+
+#~ msgid "Use Batch File"
+#~ msgstr "استخدم ملف الدفعة"
+
+#~ msgid "Authenticate"
+#~ msgstr "مصادقة/توثيق"
+
+#~ msgid "Use your previous download options for this download"
+#~ msgstr "استخدم خيارات التنزيل السابقة لهذا التنزيل"
+
+#~ msgid "Validating"
+#~ msgstr "يتحقَّق"
+
+#~ msgid ""
+#~ "Generic file types do not fully support embedding thumbnails and "
+#~ "subtitles.\n"
+#~ "Please select a specific file type that is known to support embedding\n"
+#~ "to prevent separate files from being written."
+#~ msgstr ""
+#~ "أنواع الملفات العامة لاتدعم دمج صور العرض والترجمات. \n"
+#~ "يرجى إختيار نوع ملف داعم للدمج \n"
+#~ "لتجنب حفظ ملفات الترجمة والصور بشكل مستقل بالتخزين."
+
+#~ msgid "Advanced Options"
+#~ msgstr "خيارات متقدمة"
+
+#~ msgid "Revert to Original"
+#~ msgstr "عد للأصل"
+
+#, fuzzy
+#~ msgid ""
+#~ "Generic file types do not fully support embedding thumbnails and writing "
+#~ "playlist files. Please select a specific file type that is known to "
+#~ "support embedding to prevent separate files from being written."
+#~ msgstr ""
+#~ "أنواع الملفات العامة لاتدعم دمج صور العرض والترجمات. \n"
+#~ "يُرجى إختيار نوع ملف داعم للدمج لتجنب حفظ ملفات الترجمة والصور بشكل مستقل "
+#~ "بالتخزين."
+
+#~ msgid ""
+#~ "Will be ignored for media in batch files that provide save folder paths."
+#~ msgstr ""
+#~ "سيُتجاهل للمرئيات الموجودة بملفات الدفعة المتضمنة لمناطق الحفظ بالمجلد."
+
+#~ msgid "Playlist Items"
+#~ msgstr "عناصر قائمة التشغيل"
+
+#~ msgid "Use"
+#~ msgstr "استخدم"
+
+#~ msgid "No Credentials Found"
+#~ msgstr "لا توجد بيانات توثيق"
+
+#~ msgid "Add Credential"
+#~ msgstr "أضف بيانات التوثيق"
+
+#~ msgid "Updates"
+#~ msgstr "التحديثات"
+
+#~ msgid "Update Available"
+#~ msgstr "يتوفر تحديث"
+
+#~ msgid "Stop All Downloads"
+#~ msgstr "أوقف جميع التنزيلات"
+
+#~ msgid "Clear Queued Downloads"
+#~ msgstr "امحُ التنزيلات في قائمة الانتظار"
+
+#~ msgid "Retry Failed Downloads"
+#~ msgstr "أعد محاولة التنزيلات الفاشلة"
+
+#~ msgid "No History Available"
+#~ msgstr "لا يوجد سجل تحميلات متاح"
+
+#~ msgid "No Downloads Running"
+#~ msgstr "لا توجد تنزيلات جارية"
+
+#~ msgid "No Downloads Queued"
+#~ msgstr "لا توجد تنزيلات في قائمة الانتظار"
+
+#~ msgid "No Downloads Completed"
+#~ msgstr "لا يوجد تنزيلات مكتملة"
+
+#~ msgid "Three Months"
+#~ msgstr "3 أشهر"
+
+#~ msgid "Log copied to clipboard"
+#~ msgstr "نُسخ السجل إلى الحافظة"
+
+#~ msgid "{} items"
+#~ msgstr "{} عناصر"
+
+#~ msgid ""
+#~ "{} needs a credential to download.\n"
+#~ "Please select or enter one to use."
+#~ msgstr ""
+#~ "{} بحاجة إلى بيان تحقق للتحميل\n"
+#~ "أرجو إختيار أو إدخال البيان الذي توّد استخدامه."
+
+#~ msgid "Keyring is not saving to disk. Changes will be lost."
+#~ msgstr "حافظة المفاتيح لا تحفظ على القرص. ستفقد التغييرات."
+
+#~ msgid "Modify"
+#~ msgstr "تغيير"
+
+#~ msgid "Name (Empty)"
+#~ msgstr "الاسم (فارغ)"
+
+#~ msgid "Username (Empty)"
+#~ msgstr "اسم المستخدم (فارغ)"
+
+#~ msgid "Password (Empty)"
+#~ msgstr "كلمة المرور (فارغة)"
+
+#~ msgid "URL (Invalid)"
+#~ msgstr "الرابط (غير صحيح)"
+
+#~ msgid "Name (Exists)"
+#~ msgstr "الاسم (موجود فعلاً)"
+
+#~ msgid "Credential (Database Error)"
+#~ msgstr "بيانات الاعتماد (خطأ في قاعدة البيانات)"
+
+#~ msgid "Exit?"
+#~ msgstr "خروج؟"
+
+#~ msgid "Exit"
+#~ msgstr "خروج"
+
+#~ msgid "Ok"
+#~ msgstr "حسنًا"
+
+#~ msgid "{} version {} is available to download and install"
+#~ msgstr "الإصدار {} من {} متاح للتنزيل والتثبيت"
+
+#~ msgid "Manage"
+#~ msgstr "أدر"
+
+#~ msgid "Update completed successfully"
+#~ msgstr "اكتمل التحديث بنجاح"
+
+#~ msgid "Args (Empty)"
+#~ msgstr "المعطيات (فارغ)"
+
+#~ msgid "Show Log"
+#~ msgstr "عرض سجل الحالة"
+
+#~ msgid "Open Containing Folder"
+#~ msgstr "افتح المجلد الشامل"
+
+#~ msgid "Media"
+#~ msgstr "مرئيات"
+
+#~ msgid "Split Video by Chapters"
+#~ msgstr "تقسيم الفيديو حسب الفصول"
+
+#~ msgid "Use manual credentials"
+#~ msgstr "استخدم بيانات الاعتماد اليدوية"
+
+#~ msgid "Items ({})"
+#~ msgstr "عناصر ({})"
+
+#~ msgid ""
+#~ "{} needs a credential to download. Please select or enter one to use."
+#~ msgstr ""
+#~ "{} يحتاج إلى بيانات اعتماد للتنزيل. يرجى تحديد أو إدخال واحد للاستخدام."
+
+#, fuzzy
+#~ msgid ""
+#~ "The keyring is not saving changes to disk. Any changes made will be lost"
+#~ msgstr ""
+#~ "حافظة المفاتيح لا تحفظ التغييرات على القرص. سيتم فقدان أي تغييرات تم "
+#~ "إجراؤها عند إغلاق التطبيق."
+
+#~ msgid "New Credential"
+#~ msgstr "بيانات اعتماد جديدة"
+
+#~ msgid "The provided url is invalid."
+#~ msgstr "الرابط المُدخل غير صحيح."
+
+#~ msgid "There was an unknown error adding the credential to the keyring."
+#~ msgstr "حدث خطأ غير معروف أثناء إضافة بيانات الاعتماد إلى حافظة المفاتيح."
+
+#~ msgid "Edit Credential"
+#~ msgstr "تعديل بيانات الاعتماد"
+
+#~ msgid "Save"
+#~ msgstr "احفظ"
+
+#~ msgid "Delete Credential"
+#~ msgstr "حذف بيانات الاعتماد"
+
+#~ msgid "Start"
+#~ msgstr "ابدأ"
+
+#~ msgid "Documentation"
+#~ msgstr "الوثائق"
+
+#~ msgid "You're up to date"
+#~ msgstr "أنت محدث بالكامل"
+
+#~ msgid ""
+#~ "We will let you know once app or yt-dlp updates are available to install"
+#~ msgstr "سنخبرك بمجرد توفر تحديثات للتطبيق أو yt-dlp للتنزيل"
+
+#~ msgid "Downloading the update"
+#~ msgstr "جارِ تنزيل التحديث"
+
+#~ msgid "Check for pre-release (beta) versions of {}"
+#~ msgstr "تحقق من الإصدارات التجريبية (بيتا) لـ {}"
+
+#~ msgid "Version {}"
+#~ msgstr "الإصدار {}"
+
+#~ msgid "The installer will start once the download is complete"
+#~ msgstr "سيبدأ المُثبّت بمجرد اكتمال التنزيل"
+
+#~ msgid "Debug information copied to clipboard"
+#~ msgstr "نُسخ معلومات تصحيح العلل إلى الحافظة"
+
+#~ msgid "Light"
+#~ msgstr "فاتح"
+
+#~ msgid "Dark"
+#~ msgstr "داكن"
+
+#, fuzzy
+#~ msgid "Postprocessing"
+#~ msgstr "جاري المعالجة"
+
+#, fuzzy
+#~ msgid "Arguments"
+#~ msgstr "بيانات اعتماد جديدة"
+
+#, fuzzy
+#~ msgid "New Argument"
+#~ msgstr "بيانات اعتماد جديدة"
+
+#, fuzzy
+#~ msgid "The argument args cannot be empty."
+#~ msgstr "اسم بيانات الاعتماد لا يمكن أن يكون فارغًا."
+
+#, fuzzy
+#~ msgid "Edit Argument"
+#~ msgstr "تعديل بيانات الاعتماد"
+
+#, fuzzy
+#~ msgid "Delete Argument"
+#~ msgstr "حذف بيانات الاعتماد"
+
+#, fuzzy
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "```{}```"
+#~ msgstr "لم يتم تأكيد عملية التحميل: {}"
+
+#~ msgid "Error attempting to validate download: {}"
+#~ msgstr "لم يتم تأكيد عملية التحميل: {}"
+
+#, fuzzy
+#~ msgid ""
+#~ "The url provided is invalid or unable to be reached. Check the url, the "
+#~ "authentication used, the cookies settings, and the preferred codecs "
+#~ "selected. Note that the service may have blocked your IP or the video may "
+#~ "be geo-restricted."
+#~ msgstr ""
+#~ "رابط الـ URL المقدم غير صالح أو لا يمكن الوصول إليه. تحقق من الرابط، وطرق "
+#~ "المصادقة المستخدمة، والمتصفح المحدد لملفات تعريف الارتباط في التفضيلات. "
+#~ "مع العلم أن اليوتيوب قد حظر عنوان بروتوكول الشابكة/IP Address الخاص بك أو "
+#~ "أن المقطع محدود جغرافيًا."
+
+#~ msgid "Download Finished With Error"
+#~ msgstr "اكتمل التنزيل مع وجود خطأ"
+
+#~ msgid "N/A"
+#~ msgstr "غير معروف"
+
+#, fuzzy
+#~ msgid "Use aria2c instead of yt-dlp's native downloader"
+#~ msgstr "سيستخدم (بارا-بوليك) aria2c بدلًا من محمّل yt-dlp الأصلي."
+
+#~ msgid "Safari"
+#~ msgstr "متصفح \"سفاري/متصفح أبل\""
+
+#~ msgid "Back"
+#~ msgstr "عودة"
+
+#~ msgid ""
+#~ "The update is downloading in the background and will start once it "
+#~ "finishes"
+#~ msgstr "تنزيل التحديث جارٍ بالخلفية وسوف يبدأ بعد إنتهائه."
+
+#~ msgid "Developers"
+#~ msgstr "المُطورّين"
+
+#~ msgid "Designers"
+#~ msgstr "المُصممين"
+
+#~ msgid "Artists"
+#~ msgstr "الرسامين"
+
+#~ msgid "Automatically Check for Updates"
+#~ msgstr "التحقق من التحديثات تلقائيًا"
+
+#~ msgid "Copy Command to Clipboard"
+#~ msgstr "انسخ الأمر للحافظة"
+
+#~ msgid "Parabolic will limit the number of threads used by ffmpeg."
+#~ msgstr "سيحُد (بارا-بوليك) من عدد المسارات التي يستخدمها ffmpeg."
+
+#~ msgid "Parabolic will include a media's id in its default title."
+#~ msgstr "(بارا-بوليك) سيُرفق معرّف الملف المرئي في تسميتها الإفتراضية."
+
+#~ msgid ""
+#~ "The video codec Parabolic should prefer when parsing media formats to "
+#~ "download."
+#~ msgstr ""
+#~ "ترميز المقطع الذي يُفضِّلُه (بارا-بوليك) أثناء نحليل صيغ المرئيات للتحميل."
+
+#~ msgid ""
+#~ "The audio codec Parabolic should prefer when parsing media formats to "
+#~ "download."
+#~ msgstr ""
+#~ "ترميز الصوت الذي يُفضِّلُه (بارا-بوليك) أثناء نحليل صيغ المرئيات للتحميل."
+
+#~ msgid ""
+#~ "The file format Parabolic should ensure all subtitles are downloaded as."
+#~ msgstr "صيغة الملف الذي يضمنه (بارا-بوليك) بتحميل كل الترجمات."
+
+#, fuzzy
+#~ msgid ""
+#~ "Parabolic will show these arguments below for selection in the add "
+#~ "download dialog."
+#~ msgstr "برنامج (بارا-بوليك) سيمنع خمول حاسوبك أثناء عمليات التحميل."
+
+#~ msgid "Disclaimer"
+#~ msgstr "إخلاء مسؤولية"
+
+#~ msgid ""
+#~ "The authors of Nickvision Parabolic are not responsible/liable for any "
+#~ "misuse of this program that may violate local copyright/DMCA laws. Users "
+#~ "use this application at their own risk."
+#~ msgstr ""
+#~ "مطوِّري هذا البرنامج ليسوا مسؤولين عن أي اساءة لقوانين حقوق النشر المحلية "
+#~ "أو قانون الألفية للملكية الرقمية (DMCA). يستخدم المستخدمون هذا التطبيق "
+#~ "على مسؤوليتهم الخاصة."
+
+#~ msgid "UI"
+#~ msgstr "واجهة المستخدم"
+
+#, fuzzy
+#~ msgid "Download some media to see it here"
+#~ msgstr "حمّل الوسائط"
+
+#, fuzzy
+#~ msgid "Add, delete and modify credentials for validating websites"
+#~ msgstr "أدخل، إحذف، وعدّل مُعتمدات بياناتك لمواقع الوسائط."
+
+#~ msgid "Add a credential to get started"
+#~ msgstr "أضف بيان توثيق لتبدأ."
+
+#, fuzzy
+#~ msgid "Revert File Name"
+#~ msgstr "إسم الملف"
+
+#~ msgid "Notification"
+#~ msgstr "الإشعار"
+
+#~ msgid "No Download Log"
+#~ msgstr "لا يوجد سجل تحميل"
+
+#~ msgid "Copy"
+#~ msgstr "نسخ"
+
+#~ msgid "No save folder selected"
+#~ msgstr "لم يتم تحديد مجلد للتنزيل"
+
+#~ msgid "Enter file name here"
+#~ msgstr "أدخل اسم الملف هنا"
+
+#~ msgid "Enter start time here"
+#~ msgstr "أدخل وقت بداية القص هنا"
+
+#~ msgid "Enter end time here"
+#~ msgstr "أدخل نهاية وقت القص هنا"
+
+#~ msgid "File"
+#~ msgstr "ملف"
+
+#~ msgid "View"
+#~ msgstr "عرض"
+
+#~ msgid "Downloading (0)"
+#~ msgstr "جارٍ التنزيل (0)"
+
+#~ msgid "Queued (0)"
+#~ msgstr "في قائمة الانتظار (0)"
+
+#~ msgid "Completed (0)"
+#~ msgstr "مكتمل (0)"
+
+#~ msgid "Parabolic (Preview)"
+#~ msgstr "بارابوليك (معاينة)"
+
+#~ msgid "Queued ({})"
+#~ msgstr "في قائمة الانتظار ({})"
+
+#~ msgid "Completed ({})"
+#~ msgstr "مكتمل ({})"
+
+#~ msgid ""
+#~ "Parabolic will recover downloads that were in progress when the app "
+#~ "crashed."
+#~ msgstr ""
+#~ "سيستعيد برنامج (بارا-بوليك) التحميلات التي كانت جارية قبل أن يتعطل "
+#~ "التطبيق."
+
+#~ msgid "Download Immediately After Validation"
+#~ msgstr "حمل فورًا بعد التحقق"
+
+#~ msgid ""
+#~ "Parabolic will immediately download media after validation, without "
+#~ "presenting configuration options to the user."
+#~ msgstr ""
+#~ "سيحمّل برنامج (بارا-بوليك) المرئيات بعد التوقيف، من دون إظهار خيارات الضبط "
+#~ "للمستخدم."
+
+#~ msgid "The limit to apply to downloads with limiting speed enabled."
+#~ msgstr "تم تفعيل الحد المنطبق فقط على التنزيلات التي تم حد سرعتها."
+
+#~ msgid "Configure downloading with aria2c."
+#~ msgstr "خصص التحميل بaria2c."
+
+#~ msgid ""
+#~ "The url provided is invalid or unable to be reached. Check the url, the "
+#~ "authentication used, and the selected browser for cookies in settings. "
+#~ "Note that YouTube may have blocked your IP or the video may be geo-"
+#~ "restricted."
+#~ msgstr ""
+#~ "الرابط الذي أدخلته غير صحيح أو لا يمكن الوصول إليه. تحقق من الرابط، "
+#~ "والتوثيق المستخدم، والمتصفح المُسْتَخدم لبيانات تعريف الإرتباط في الإعدادات. "
+#~ "مع العلم أن اليوتيوب قد حظر عنوان بروتوكول الشابكة/IP Address الخاص بك أو "
+#~ "أن المقطع محدود جغرافيًا."
+
+#~ msgid "Past Downloads"
+#~ msgstr "التنزيلات السابقة"
+
+#~ msgid "No Download History"
+#~ msgstr "سجل التحميل فارغ"
+
+#~ msgid "Downloads Finished"
+#~ msgstr "اكتملت التنزيلات"
+
+#~ msgid "All downloads have finished"
+#~ msgstr "إكتملت التنزيلات"
+
+#~ msgid "Completed Notification Trigger"
+#~ msgstr "زر إشعار الانتهاء"
+
+#~ msgid "For each download"
+#~ msgstr "لكلِّ تنزيل"
+
+#~ msgid "Verbose Logging"
+#~ msgstr "تسجيل الإطناب"
+
+#~ msgid "Revert"
+#~ msgstr "إرجاع"
+
+#~ msgid "Select"
+#~ msgstr "حدد"
+
+#~ msgid "Select save folder"
+#~ msgstr "اختر مجلد الحفظ"
+
+#~ msgid "Language"
+#~ msgstr "اللغة"
+
+#~ msgid "WARNING: Using aria2 to download. Progress will not be shown."
+#~ msgstr "تحذير: يتم استخدام aria2 للتنزيل. لن يتم عرض التقدم."
+
+#~ msgid "WARNING: Using ffmpeg to download. Progress will not be shown."
+#~ msgstr "تحذير: سيتم استخدام ffmpeg للتنزيل. لن يتم عرض التقدم."
+
+#~ msgid "Quality"
+#~ msgstr "الجودة"
+
+#~ msgid "Default"
+#~ msgstr "الجودة الإفتراضية"
+
+#~ msgid "Download Subtitles"
+#~ msgstr "تحميل الترجمة"
+
+#~ msgid "Good"
+#~ msgstr "جيدة"
+
+#~ msgid "Add Download (Ctrl+N)"
+#~ msgstr "أضف تنزيلًا (Ctrl + N)"
+
+#, csharp-format
+#~ msgid "{0} download — {1:f1}% ({2})"
+#~ msgid_plural "{0} downloads — {1:f1}% ({2})"
+#~ msgstr[0] "لا تنزيلات"
+#~ msgstr[1] "تنزيل واحد — {1:f1}% ({2})"
+#~ msgstr[2] "تنزيلان — {1:f1}% ({2})"
+#~ msgstr[3] "{0} تنزيلات — {1:f1}% ({2})"
+#~ msgstr[4] "{0} تنزيلًا — {1:f1}% ({2})"
+#~ msgstr[5] "{0} تنزيل — {1:f1}% ({2})"
+
+#~ msgid ""
+#~ "A cookies file can be provided to yt-dlp to allow downloading media that "
+#~ "requires a login."
+#~ msgstr ""
+#~ "لك أن تدخل ملف تعريف ارتباط في yt-dlp، وعندها تستطيع أن تنزِّل الوسائط التي "
+#~ "تتطلب الولوج."
+
+#~ msgid "Add Login"
+#~ msgstr "أضف ولوجًا"
+
+#~ msgid "Allow Running In Background"
+#~ msgstr "اسمح بالعمل في الخلفية"
+
+#~ msgid ""
+#~ "Clear metadata fields containing the URL and other identifying "
+#~ "information of the media source"
+#~ msgstr ""
+#~ "امحُ البيانات الوصفية التي فيها الرابط وغيره من الأخبار عن مصدر الوسائط"
+
+#~ msgid "Close and Stop Downloads?"
+#~ msgstr "أأغلق التطبيق وأوقف التنزيلات؟"
+
+#~ msgid ""
+#~ "Cookies can be passed to yt-dlp in the form of TXT files. Export cookies "
+#~ "from your browser using the following extensions (use at your own risk):"
+#~ msgstr ""
+#~ "تدخل ملفات تعريف الارتباط في yt-dlp في تنسيق ملف نص. يمكنك أن تصدِّرها من "
+#~ "متصفحك باستخدام الامتدادات التالية (استخدمها على مسؤوليتك):"
+
+#~ msgid "Cookies File Information"
+#~ msgstr "معلومات ملف تعريف الارتباط"
+
+#~ msgid "Crop Thumbnail"
+#~ msgstr "قص الصور المصغرة"
+
+#~ msgid "DaPigGuy"
+#~ msgstr "DaPigGuy"
+
+#, fuzzy
+#~ msgid ""
+#~ "Different sites can use different language code formats for the same "
+#~ "language. You may encounter one of the following three types: two-letter, "
+#~ "two-letter with region, or three-letter. For example, \"en\", \"en-US\" "
+#~ "and \"eng\" are all used for English.\n"
+#~ "Please specify all valid codes for your languages for the best results. "
+#~ "Auto-generated subtitles will also be downloaded if available.\n"
+#~ "\n"
+#~ "You can specify \"all\" instead to download all subtitles, including auto-"
+#~ "generated ones. To exclude auto-generated ones, turn off the option below."
+#~ msgstr ""
+#~ "يختلف ترميز ذات اللغة حسب الموقع، بعض المواقع ترمِّز اللغات بحرفين، وبعضها "
+#~ "بحرفين ومنطقة، وبعضها بثلاثة، فيكتبون\n"
+#~ "«ar» و «ar-SA» و «ara» يقصدون العربية.\n"
+#~ "\n"
+#~ "وإن عيَّنت «الكل» نزَّلت كلَّ الترجمات عدى المولَّدة تلقائيًّا."
+
+#~ msgid "Disable"
+#~ msgstr "عطِّل"
+
+#~ msgid "Disable Keyring?"
+#~ msgstr "تعطيل حلقة مفاتيح؟"
+
+#~ msgid ""
+#~ "Disabling the keyring will delete all data currently stored inside. Are "
+#~ "you sure you want to disable it?"
+#~ msgstr ""
+#~ "سيؤدي تعطيل حلقة المفاتيح إلى حذف جميع البيانات المخزنة حاليًا بالداخل. هل "
+#~ "أنت متأكد أنك تريد تعطيله؟"
+
+#~ msgid "Disallow Conversions"
+#~ msgstr "امنع التحويلات"
+
+#~ msgid "Download Specific Timeframe"
+#~ msgstr "تحميل جزء معين"
+
+#~ msgid "Download using aria2 has started"
+#~ msgstr "بدأ التنزيل باستخدام آريا٢"
+
+#~ msgid "Download using ffmpeg has started"
+#~ msgstr "بدأ التنزيل باستخدام ffmpeg"
+
+#, csharp-format
+#~ msgid "Downloading {0:f2}% ({1})"
+#~ msgstr "ينزَّل {0:f2}% ({1})"
+
+#, fuzzy
+#~ msgid "Downloading..."
+#~ msgstr "ينزَّل"
+
+#~ msgid ""
+#~ "Enable to use aria2 downloader. It can be faster, but you will not see "
+#~ "download progress."
+#~ msgstr "مكِّنه لتستخدم منزِّل آريا٢، فربما يكون أسرع، ولكنك لن ترى سير التنزيل."
+
+#~ msgid "End Time (Invalid)"
+#~ msgstr "وقت الانتهاء (غير صالح)"
+
+#, fuzzy
+#~ msgid "Enter URL here"
+#~ msgstr "أدخل رابط الوسائط هنا"
+
+#~ msgid "Failed to enable keyring."
+#~ msgstr "تعذَّر تمكين حلقة المفاتيح."
+
+#~ msgid ""
+#~ "If enabled, Parabolic will download the appropriate video/audio format "
+#~ "for the selected quality without converting to other formats. (You will "
+#~ "be unable to select a file format)"
+#~ msgstr ""
+#~ "إن مُكِّن هذا فلن يحوَّل المقطع\\الصوت المنزَّل من تنسيق لآخر، بل سوف يكون "
+#~ "تنسيقه حسب الجودة المختارة. (لن تستطيع اختيار تنسيق للملف)"
+
+#~ msgid ""
+#~ "In combination with the trigger, completed notifications will only be "
+#~ "shown if the window is not focused."
+#~ msgstr "تظهر إشعارات الانتهاء فقط حال حدوث سببها وكون النافذة غير مركَّزة."
+
+#~ msgid "Keyring Credential"
+#~ msgstr "الاعتماد حلقة مفاتيح"
+
+#~ msgid "Keyring Disabled"
+#~ msgstr "حلقة المفاتيح معطَّلة"
+
+#~ msgid "Keyring locked"
+#~ msgstr "حلقة مفاتيح مقفلة"
+
+#, fuzzy
+#~ msgid "Keyring locked."
+#~ msgstr "حلقة مفاتيح مقفلة"
+
+#~ msgid "Language Code Information"
+#~ msgstr "معلومات رمز اللغة"
+
+#~ msgid "Leave empty to download from start."
+#~ msgstr "اتركه فارغًا للتنزيل من البداية."
+
+#~ msgid "List of supported sites"
+#~ msgstr "قائمة المواقع المدعومة"
+
+#~ msgid "Login"
+#~ msgstr "لُج"
+
+#~ msgid "Make thumbnail square, useful when downloading music."
+#~ msgstr "اجعل الصورة المصغرة مربعة، مفيدة عند تنزيل الموسيقى."
+
+#~ msgid "Maximum Quality"
+#~ msgstr "أقصى جودة"
+
+#~ msgid ""
+#~ "Media can possibly be cut inaccurately.\n"
+#~ "Enabling this option will disable the use of aria2 as the downloader if "
+#~ "it is enabled."
+#~ msgstr ""
+#~ "من الممكن أن تُقطَع الوسائط بغير دقة.\n"
+#~ "تمكين هذا الخيار يعطِّل استخدام آريا٢ منزِّلًا."
+
+#~ msgid "Media URL (Invalid)"
+#~ msgstr "رابط الوسائط (غير صالح)"
+
+#~ msgid "Nicholas Logozzo"
+#~ msgstr "Nicholas Logozzo"
+
+#~ msgid "No active internet connection"
+#~ msgstr "لا يوجد اتصال إنترنت"
+
+#, fuzzy
+#~ msgid "No Completed Downloads"
+#~ msgstr "امحُ التنزيلات المكتملة"
+
+#~ msgid "No Previous Downloads"
+#~ msgstr "لا توجد تنزيلات سابقة"
+
+#, fuzzy
+#~ msgid "No Queued Downloads"
+#~ msgstr "امسح التنزيلات التي في قائمة الانتظار"
+
+#~ msgid "Preparing..."
+#~ msgstr "يجهِّز..."
+
+#~ msgid "Reset"
+#~ msgstr "صفِّر"
+
+#~ msgid "Reset Keyring?"
+#~ msgstr "أأصفِّر حلقة المفاتيح؟"
+
+#~ msgid "Reset to default"
+#~ msgstr "صفِّر"
+
+#~ msgid "Restart the app to unlock the keyring."
+#~ msgstr "أعد تشغيل التطبيق لفتح حلقة المفاتيح."
+
+#~ msgid "Retry Download"
+#~ msgstr "حاول إعادة التنزيل"
+
+#~ msgid "Save Folder (Invalid)"
+#~ msgstr "مجلد الحفظ (غير صالح)"
+
+#~ msgid "Select items to download or change file names."
+#~ msgstr "حدد العناصر لتنزِّلها أو لتغيِّر أسماءها."
+
+#~ msgid ""
+#~ "Some downloads are still in progress.\n"
+#~ "Are you sure you want to close Parabolic and stop the running downloads?"
+#~ msgstr ""
+#~ "لا تزل بعض التنزيلات جاريةً.\n"
+#~ "أمتأكد أنك تريد إغلاق محوِّل المقاطع وإيقاف التنزيلات الجارية؟"
+
+#~ msgid "Some downloads finished with errors!"
+#~ msgstr "انتهت بعض التنزيلات بخطأ!"
+
+#~ msgid "Splits the video into multiple smaller ones based on its chapters."
+#~ msgstr "قسِّم المقطع إلى عدة مقاطع أصغر حسب فصوله."
+
+#~ msgid "SponsorBlock Information (opens in a web browser)"
+#~ msgstr "أخبار SponsorBlock (تُفتَح في المتصفح)"
+
+#~ msgid "Start Time (Invalid)"
+#~ msgstr "وقت البدء (غير صالح)"
+
+#, fuzzy
+#~ msgid "Subtitle Languages"
+#~ msgstr "لغات الترجمة (غير صالح)"
+
+#~ msgid "Subtitle Languages (Comma-Separated)"
+#~ msgstr "لغات الترجمة (مفصولة بفاصلة)"
+
+#~ msgid "Subtitle Languages (Invalid)"
+#~ msgstr "لغات الترجمة (غير صالح)"
+
+#~ msgid ""
+#~ "This will delete the previous keyring removing all passwords with it. "
+#~ "This action is irreversible."
+#~ msgstr ""
+#~ "سيؤدي هذا إلى حذف حلقة المفاتيح السابقة وإزالة جميع كلمات المرور معها. "
+#~ "هذا الإجراء لا رجعة فيه."
+
+#~ msgid "Unable to disable keyring."
+#~ msgstr "تعذَّر تعطيل حلقة المفاتيح."
+
+#~ msgid "Unable to reset keyring."
+#~ msgstr "تعذَّر تصفير حلقة المفاتيح."
+
+#~ msgid "Undo Title Editing"
+#~ msgstr "تراجع عن تحرير العناوين"
+
+#~ msgid "Unlock Keyring"
+#~ msgstr "فتح حلقة مفاتيح"
+
+#, fuzzy
+#~ msgid "Unset Cookies File"
+#~ msgstr "حدِّد ملف تعريف الارتباط"
+
+#, fuzzy
+#~ msgid ""
+#~ "Use keyring to safely store credentials for sites that require a user "
+#~ "name and password to login."
+#~ msgstr ""
+#~ "استخدم حلقة المفاتيح لتخزين بيانات الاعتماد للمواقع التي تتطلب الولوج "
+#~ "باستخدام اسم المستخدم وكلمة المرور بأمان."
+
+#, fuzzy
+#~ msgid "User Name"
+#~ msgstr "اسم المستخدم"
+
+#~ msgid "Waiting..."
+#~ msgstr "ينتظر..."
+
+#~ msgid "Leave empty to download to end."
+#~ msgstr "اتركه فارغًا للتنزيل حتى النهاية."
+
+#~ msgid "Manage previously downloaded media."
+#~ msgstr "أدر الوسائط المنزَّلة."
+
+#, fuzzy
+#~ msgid "Search history"
+#~ msgstr "امسح السجلَّ"
+
+#~ msgid "Disable Keyring"
+#~ msgstr "أأعطِّل حلقة المفاتيح؟"
+
+#~ msgid "Migrate to Secret-Secured Keyring"
+#~ msgstr "انتقل لاستخدام حلقة المفاتيح المؤمَّنة"
+
+#~ msgid "Migrate Keyring"
+#~ msgstr "انقل حلقة المفاتيح"
+
+#~ msgid "Skip"
+#~ msgstr "تخطَّ"
+
+#~ msgid "Unlock"
+#~ msgstr "فتح"
+
+#~ msgid "Hide the window instead of quitting if there are downloads running."
+#~ msgstr "أخفِ النافذة بدلًا من إنهاء البرنامج حال وجود تنزيلات تنزَّل."
+
+#~ msgid "Apply"
+#~ msgstr "طبِّق"
+
+#, fuzzy
+#~ msgid "Copied debug info to clipboard."
+#~ msgstr "انسخ إلى الحافظة"
+
+#, csharp-format
+#~ msgid "Remaining Downloads: {0}"
+#~ msgstr "التنزيلات المتبقية : {0}"
+
+#~ msgid "YouTube;Downloader;ytdlp;Nickvision;Tube;Converter;"
+#~ msgstr "يوتيوب ؛ تنزيل ؛ ytdlp ؛ Nickvision ؛Tube;Converter;"
+
+#~ msgid "— A basic yt-dlp frontend"
+#~ msgstr "— واجهة يسيرة ل‍ yt-dlp"
+
+#~ msgid ""
+#~ "— Supports downloading videos in multiple formats (mp4, webm, mp3, opus, "
+#~ "flac, and wav)"
+#~ msgstr ""
+#~ "— يدعم تنزيل المقاطع بعدة تنسيقات (إم‌بي٤، وب‌إم، إم‌بي٣، أوبس، فلاك، واف)"
+
+#~ msgid "— Run multiple downloads at a time"
+#~ msgstr "— ينزِّل أكثر من تنزيل آنًا"
+
+#~ msgid "— Supports downloading metadata and video subtitles"
+#~ msgstr "— يدعم تنزيل بيانات الوصف وترجمات المقاطع"
+
+#, fuzzy
+#~ msgid "Preparing required tools..."
+#~ msgstr "يجهِّز..."
+
+#~ msgid "Unable to setup dependencies. Please restart the app and try again."
+#~ msgstr "تعذر تثبيت التبعيات. أعد تشغيل التطبيق وحاول مرةً أخرى."
+
+#~ msgid "Remove data about media source"
+#~ msgstr "أزل بيانات المصدر"
+
+#~ msgid "Set Password"
+#~ msgstr "عيِّن كلمة السر"
+
+#~ msgid "New Password"
+#~ msgstr "كلمة السر الجديدة"
+
+#~ msgid "Confirm Password"
+#~ msgstr "تأكيد كلمة السر"
+
+#~ msgid "If the password is lost, there is no way to restore the keyring!"
+#~ msgstr "إذا فقدت كلمة المرور ، فلا توجد طريقة لاستعادة حلقة المفاتيح!"
+
+#~ msgid "Continue"
+#~ msgstr "استمرَّ"
+
+#~ msgid "Unable to unlock keyring. Restart the app to try again."
+#~ msgstr ""
+#~ "غير قادر على فتح حلقة المفاتيح. أعد تشغيل التطبيق للمحاولة مرة أخرى."
+
+#~ msgid "Keyring has not been unlocked."
+#~ msgstr "لم يتم فتح حلقة المفاتيح."
+
+#, csharp-format
+#~ msgid ""
+#~ "David Lapshin {0}\n"
+#~ "Brage Fuglseth {1}\n"
+#~ "marcin {2}"
+#~ msgstr ""
+#~ "ديفد لابشن {0}\n"
+#~ "بريج فقلسث {1}\n"
+#~ "مارسن {2}"
+
+#, csharp-format
+#~ msgid ""
+#~ "Nicholas Logozzo {0}\n"
+#~ "Fyodor Sobolev {1}\n"
+#~ "DaPigGuy {2}"
+#~ msgstr ""
+#~ "نيكولاس لوجوزو {0}\n"
+#~ "فيودور سوبليف {1}\n"
+#~ "دا‌بق‌جاي {2}"
+
+#~ msgid "youtube"
+#~ msgstr "يوتيوب"
+
+#~ msgid "video"
+#~ msgstr "مقطع"
+
+#~ msgid "audio"
+#~ msgstr "صوت"
+
+#~ msgid "download"
+#~ msgstr "تحميل"
+
+#~ msgid "Customize the application's user interface."
+#~ msgstr "خصِّص واجهة مستخدم التطبيق."
+
+#~ msgid "Customize downloader settings."
+#~ msgstr "خصِّص إعدادات المنزِّل."
+
+#~ msgid "Customize converter settings."
+#~ msgstr "خصِّص إعدادات المحوِّل."
+
+#~ msgid "About Tube Converter"
+#~ msgstr "عن محول المقاطع"
+
+#~ msgid "Tube Converter"
+#~ msgstr "محول المقاطع"
+
+#~ msgid "Get video and audio from the web"
+#~ msgstr "اجلب مقاطع وصوتيات من الوِب"
+
+#~ msgid "Authenticate (Invalid)"
+#~ msgstr "المصادقة (غير صالح)"
+
+#~ msgid ""
+#~ "Please provide credentials only if required by the website you are "
+#~ "downloading media from."
+#~ msgstr "أدخل بيانات الاعتماد فقط إذا طلبتها الصفحة التي تنزِّل منها."
+
+#~ msgid "A link has been detected in your clipboard."
+#~ msgstr "عُثر على رابط في الحافظة."
+
+#~ msgid "Scan Clipboard for URLs"
+#~ msgstr "افحص الحافظة بحثًا عن روابط"
+
+#, fuzzy
+#~ msgid "Link pasted from clipboard."
+#~ msgstr "الصق من الحافظة"
+
+#~ msgid "The maximum number of connections to one server for each download."
+#~ msgstr "أكبر عدد اتصالات تتصل بخادوم واحد لكل تنزيل."
+
+#~ msgid "If checked, media metadata will be included in the downloaded file."
+#~ msgstr ""
+#~ "إذا تم تحديده، فسيتم تضمين البيانات الوصفية للوسائط في المِلَفّ الذي تم "
+#~ "تنزيله."
+
+#~ msgid "More options for configuring the download."
+#~ msgstr "المزيد من الخيارات لتخصيص التنزيل."
+
+#~ msgid ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Contributors on GitHub ❤️ https://github.com/NickvisionApps/Parabolic/"
+#~ "graphs/contributors"
+#~ msgstr ""
+#~ "نيكولاس لوجوزو https://github.com/nlogozzo\n"
+#~ "المساهمون من جت‌هب ❤️ GitHub ❤️ https://github.com/NickvisionApps/"
+#~ "TubeConverter/graphs/contributors"
+
+#~ msgid ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Fyodor Sobolev https://github.com/fsobolev\n"
+#~ "DaPigGuy https://github.com/DaPigGuy"
+#~ msgstr ""
+#~ "Nicholas Logozzo https://github.com/nlogozz\n"
+#~ "Fyodor Sobolev https://github.com/fsobolev\n"
+#~ "DaPigGuy https://github.com/DaPigGuy"
+
+#~ msgid "New"
+#~ msgstr "جديد"
+
+#~ msgid ""
+#~ "Downloading required dependencies...\n"
+#~ "\n"
+#~ "(This may take some time)"
+#~ msgstr ""
+#~ "تنزَّل التبعيات المطلوبة...\n"
+#~ "\n"
+#~ "(قد يستغرق هذا بعض الوقت)"
+
+#~ msgctxt "Night"
+#~ msgid "Good Morning!"
+#~ msgstr "صباح الخير!"
+
+#~ msgid "Good Afternoon!"
+#~ msgstr "مساء الخير!"
+
+#~ msgid "Good Evening!"
+#~ msgstr "مساء الخير!"
+
+#~ msgctxt "Morning"
+#~ msgid "Good Morning!"
+#~ msgstr "صباح الخير!"
+
+#~ msgid ""
+#~ "— A basic yt-dlp frontend\n"
+#~ "— Supports downloading videos in multiple formats (mp4, webm, mp3, opus, "
+#~ "flac, and wav)\n"
+#~ "— Run multiple downloads at a time\n"
+#~ "— Supports downloading metadata and video subtitles"
+#~ msgstr ""
+#~ "—واجهة أساس ل‍ yt-dlp\n"
+#~ "—يدعم تنزيل المقاطع بعدَّة نُسُق (إم‌بي٤، وب‌إم، إم‌بي٣، أوبس، فلاك، واف)\n"
+#~ "— له تنزيل أكثر من مقطع آنًا\n"
+#~ "— يدعم تنزيل البيانات الوصفية والترجمات"
+
+#~ msgid ""
+#~ "David Lapshin https://github.com/daudix-UFO\n"
+#~ "Brage Fuglseth https://github.com/bragefuglseth\n"
+#~ "marcin https://github.com/martin-desktops"
+#~ msgstr ""
+#~ "ديفيد لابشين https://github.com/daudix-UFO\n"
+#~ "براج فوغليسيث https://github.com/bragefuglseth\n"
+#~ "ماركين https://github.com/martin-desktops"
+
+#~ msgid ""
+#~ "Hide the window instead of quitting if there are downloads running. "
+#~ "Showing background activity status requires GNOME 44+"
+#~ msgstr ""
+#~ "أخفِ النافذة بدلًا من إنهاء البرنامج حال وجود تنزيلات تنزَّل. يتطلَّب إظهار حال "
+#~ "نشاط الخلفية جنوم ٤٤+"
+
+#~ msgid "Info"
+#~ msgstr "معلومات"
+
+#~ msgid "Stop All Downloads (Ctrl+Shift+C)"
+#~ msgstr "أوقف كل التنزيلات (Ctrl + Shift + C)"
+
+#~ msgid "Retry Failed Downloads (Ctrl+Shift+R)"
+#~ msgstr "أعد تنزيل التنزيلات الفاشلة (Ctrl+Shift+R)"
+
+#~ msgid "Total Speed: {0}"
+#~ msgstr "كامل السرعة: {0}"
+
+#~ msgid "Downloading required dependencies..."
+#~ msgstr "تنزَّل التبعيات المطلوبة..."
+
+#~ msgid "Clear Queued Downloads (Ctrl+Delete)"
+#~ msgstr "امسح التنزيلات التي في قائمة الانتظار (Ctrl+Delete)"

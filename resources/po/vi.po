@@ -1,0 +1,2911 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-11 09:06+0800\n"
+"PO-Revision-Date: 2026-02-06 14:34+0000\n"
+"Last-Translator: Khải <hvksmr1996@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/nickvision-"
+"tube-converter/app/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.16-dev\n"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:27
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:103
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:57
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:84
+msgid "Add Download"
+msgstr "Thêm lượt tải"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:40
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:58
+#, fuzzy
+msgid "Discover"
+msgstr "Khôi phục"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:50
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:62
+msgid "Media URL"
+msgstr "URL của phương tiện"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:55
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:242
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:64
+msgid "Select Batch File"
+msgstr "Chọn tệp hàng loạt"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:62
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:65
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:66
+#, fuzzy
+msgid "Use Authentication"
+msgstr "Xác thực"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:67
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:67
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:32
+msgid "Credential"
+msgstr "Thông tin xác thực"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:71
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:51
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:68
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:38
+msgid "Username"
+msgstr "Tên đăng nhập"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:75
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:55
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:70
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:40
+msgid "Password"
+msgstr "Mật khẩu"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:80
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:72
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:73
+msgid "Download Immediately"
+msgstr "Tải ngay"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:81
+msgid ""
+"Media will be downloaded based off of previously configured options and "
+"sensible defaults. Options will not be shown"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:89
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:160
+msgid "Discovering Media"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:97
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:76
+msgid "This may take some time..."
+msgstr "Việc này có thể mất chút thời gian..."
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:106
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:267
+msgid "Configure"
+msgstr "Cấu hình"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:120
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:138
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:281
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:299
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:211
+msgid "Download"
+msgstr "Tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:148
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:309
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:11
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:24
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:79
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:104
+msgid "General"
+msgstr "Chung"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:153
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:82
+msgid "File Name"
+msgstr "Tên tệp"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:159
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:367
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:83
+msgid "Revert to Title"
+msgstr "Đổi về tiêu đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:166
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:314
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:84
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:108
+msgid "Save Folder"
+msgstr "Thư mục lưu"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:173
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:321
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:438
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:467
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:85
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:109
+msgid "Select Save Folder"
+msgstr "Chọn thư mục lưu"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:182
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:330
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:110
+msgid "File Type"
+msgstr "Loại tệp"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:183
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:331
+#, fuzzy
+msgid "Generic types do not support embedding thumbnails and subtitles."
+msgstr ""
+"Nếu loại tệp không hỗ trợ nhúng thì hình thu nhỏ sẽ được ghi vào file ảnh "
+"riêng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:187
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:89
+msgid "Video Format"
+msgstr "Định dạng video"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:191
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:90
+msgid "Audio Format"
+msgstr "Định dạng âm thanh"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:198
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:390
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:106
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:202
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:394
+#, fuzzy
+msgid "Available Subtitles"
+msgstr "Nhúng phụ đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:210
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:371
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:403
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:94
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:116
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:126
+msgid "Deselect All"
+msgstr "Bỏ chọn tất cả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:217
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:378
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:410
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:93
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:115
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:125
+msgid "Select All"
+msgstr "Chọn tất cả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:229
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:422
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:107
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:233
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:350
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:426
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:12
+msgid "Options"
+msgstr "Tùy chọn"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:236
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:433
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:96
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:130
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:131
+#, fuzzy
+msgid "Split into Files by Chapters"
+msgstr "Tách video theo chương"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:240
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:437
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:97
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:98
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:132
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:133
+#, fuzzy
+msgid "Export Description to File"
+msgstr "Mô tả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:244
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:441
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:99
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:100
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:134
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:135
+msgid "Exclude from History"
+msgstr "Xóa khỏi lịch sử"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:248
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:445
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:136
+msgid "Post Processor Argument"
+msgstr "Đối số bộ xử lý hậu kì"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:249
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:446
+#, fuzzy
+msgid "Arguments are configurable in Preferences"
+msgstr "(có thể thay đổi trong tùy thích)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:253
+#: Nickvision.Parabolic.Shared/Models/MediaSelectionItem.cs:27
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:102
+msgid "Start Time"
+msgstr "Thời điểm bắt đầu"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:257
+#: Nickvision.Parabolic.Shared/Models/MediaSelectionItem.cs:31
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:103
+msgid "End Time"
+msgstr "Thời điểm kết thúc"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:335
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:113
+msgid "Suggested Video Resolution"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:339
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:114
+msgid "Suggested Audio Bitrate"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:346
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:105
+msgid "Items"
+msgstr "Mục"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:353
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:117
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:118
+#, fuzzy
+msgid "Reverse Download Order"
+msgstr "Khôi phục các bản tải xuống bị lỗi?"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:357
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:119
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:120
+msgid "Number Titles"
+msgstr "Đánh số tiêu đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:358
+msgid ""
+"Numbering will be applied to titles of selected items in succession on "
+"download"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:363
+#, fuzzy
+msgid "Available Items"
+msgstr "Nhúng phụ đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:395
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:127
+msgid ""
+"Note: Some playlist items may not contain subtitles for a selected language."
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/AddDownloadDialog.blp:429
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:128
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:129
+#, fuzzy
+msgid "Export M3U Playlist File"
+msgstr "Viết tệp danh sách phát M3U"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:58
+msgid "View Log"
+msgstr "Xem nhật ký"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:75
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:179
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:44
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:154
+msgid "Pause"
+msgstr "Tạm dừng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:83
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:45
+msgid "Stop"
+msgstr "Dừng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:99
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:109
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:46
+msgid "Play"
+msgstr "Phát"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:107
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:74
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:47
+msgid "Open"
+msgstr "Mở"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:119
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:48
+msgid "Retry"
+msgstr "Thử lại"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/DownloadRow.blp:142
+msgid "Copy Log to Clipboard"
+msgstr "Chép nhật ký vào bộ nhớ tạm"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:41
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:6
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:33
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:72
+msgid "History"
+msgstr "Lịch sử"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:15
+msgid "Sort By"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:23
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:35
+msgid "Newest"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:36
+msgid "Oldest"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:36
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:37
+msgid "Save Length"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/HistoryDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:51
+#, fuzzy
+msgid "Clear All"
+msgstr "Xóa"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:85
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:25
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:73
+msgid "Keyring"
+msgstr "Keyring"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:12
+msgid "Credentials"
+msgstr "Thông tin xác thực"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:17
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:43
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:394
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:100
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:273
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:26
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:58
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:127
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:182
+msgid "Add"
+msgstr "Thêm"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:43
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:419
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:34
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:130
+msgid "Name"
+msgstr "Tên"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/KeyringDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:36
+msgid "URL"
+msgstr "URL"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/LoadingDialog.blp:5
+#, fuzzy
+msgid "Loading"
+msgstr "Đang tải"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:9
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:8
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:9
+msgid "Preferences"
+msgstr "Tùy chọn"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:10
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:14
+msgid "Keyboard Shortcuts"
+msgstr "Phím tắt"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:11
+msgid "About Parabolic"
+msgstr "Giới thiệu về Parabolic"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:17
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:91
+#, fuzzy
+msgid "Stop All Remaining"
+msgstr "Dừng tất cả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:18
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:92
+#, fuzzy
+msgid "Retry All Failed"
+msgstr "Thử lại thất bại"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:22
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:93
+#, fuzzy
+msgid "Clear All Queued"
+msgstr "Xóa các lượt tải trong hàng đợi"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:23
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:94
+#, fuzzy
+msgid "Clear All Completed"
+msgstr "Xóa các lượt tải đã hoàn tất"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:52
+msgid "Main Menu"
+msgstr "Menu chính"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:61
+#, fuzzy
+msgid "Updater"
+msgstr "Cập nhật"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:99
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:82
+msgid "Download Media"
+msgstr "Tải phương tiện"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:100
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:83
+msgid "Add a video, audio, or playlist URL to start downloading"
+msgstr ""
+"Thêm một liên kết đến video, âm thanh, hoặc danh sách phát để bắt đầu tải"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:133
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:87
+#, fuzzy
+msgid "All"
+msgstr "tất cả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:138
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:189
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:67
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:161
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:88
+msgid "Running"
+msgstr "Đang chạy"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:143
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:90
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:61
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:89
+msgid "Queued"
+msgstr "Hàng chờ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:148
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:90
+msgid "Completed"
+msgstr "Hoàn tất"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:159
+#, fuzzy
+msgid "Manage Download"
+msgstr "Tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:183
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:95
+#, fuzzy
+msgid "No Downloads"
+msgstr "Tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/MainWindow.blp:184
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:96
+#, fuzzy
+msgid "There are no downloads of this type"
+msgstr "Khi đã tải xong tất cả"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:15
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:30
+msgid "User Interface"
+msgstr "Giao diện người dùng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:18
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:34
+msgid "Theme"
+msgstr "Chủ đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:27
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:36
+msgid "Translation Language"
+msgstr "Ngôn ngữ dịch thuật"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:28
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:37
+#, fuzzy
+msgid "An application restart is required for a change to take effect"
+msgstr "Cần phải khởi động lại ứng dụng để thay đổi có hiệu lực"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:37
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:39
+#, fuzzy
+msgid "Receive Preview Updates"
+msgstr "Nhận bản cập nhật ứng dụng Beta"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:38
+msgid "Update dependencies, such as yt-dlp, to beta versions"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:47
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:43
+#, fuzzy
+msgid "Prevent Suspend"
+msgstr "Ngăn hệ thống tạm dừng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:48
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:44
+#, fuzzy
+msgid "Prevent the computer from sleeping while downloads are running"
+msgstr "Ngăn máy tính ngủ trong khi tải xuống đang chạy"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:57
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:47
+msgid "Download History Length"
+msgstr "Độ dài lịch sử tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:58
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:48
+#, fuzzy
+msgid "The amount of time to keep past downloads in the app's history"
+msgstr ""
+"Lượng thời gian để lưu giữ các lượt tải xuống trước đây trong lịch sử của "
+"ứng dụng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:68
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:85
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:31
+msgid "Downloads"
+msgstr "Tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:71
+msgid "Max Number of Running Downloads"
+msgstr "Số lượng tải xuống chạy tối đa"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:87
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:51
+msgid "Overwrite Existing Files"
+msgstr "Ghi đè tệp đã tồn tại"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:96
+msgid "Limit Filename Characters"
+msgstr "Giới hạn ký tự tên tệp"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:97
+msgid "Restrict characters in filenames to those supported only by Windows"
+msgstr "Hạn chế các ký tự trong tên tệp ở những ký tự chỉ được Windows hỗ trợ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:106
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:54
+#, fuzzy
+msgid "Include Media Id in Title"
+msgstr "Bao gồm Id phương tiện trong tiêu đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:107
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:55
+msgid "Add the media's id to its default title"
+msgstr "Thêm id của phương tiện vào tiêu đề mặc định của nó"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:116
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:58
+msgid "Include Auto-Generated Subtitles"
+msgstr "Bao gồm phụ đề tự động"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:117
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:59
+msgid ""
+"Show auto-generated subtitles to download in addition to available subtitles"
+msgstr "Hiển thị phụ đề được tạo tự động để tải xuống ngoài phụ đề có sẵn"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:126
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:62
+msgid "Preferred Video Codec"
+msgstr "Codec video ưu tiên"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:127
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:63
+msgid ""
+"Prefer this codec when parsing video formats to show available to download"
+msgstr ""
+"Thích codec này khi phân tích các định dạng video để hiển thị có sẵn để tải "
+"xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:136
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:65
+msgid "Preferred Audio Codec"
+msgstr "Codec âm thanh ưu tiên"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:137
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:66
+msgid ""
+"Prefer this codec when parsing audio formats to show available to download"
+msgstr ""
+"Ưu tiên codec này khi phân tích cú pháp các định dạng âm thanh để hiển thị "
+"có sẵn để tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:146
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:68
+msgid "Preferred Subtitle Format"
+msgstr "Định dạng phụ đề ưa thích"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:147
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:69
+msgid "Prefer this subtitle file format when downloading"
+msgstr "Ưu tiên định dạng tệp phụ đề này khi tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:158
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:162
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:32
+msgid "Downloader"
+msgstr "Trình tải"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:165
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:71
+msgid "Use Part Files"
+msgstr "Sử dụng tệp phần"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:166
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:72
+msgid ""
+"Download media in separate .part files instead of directly into the output "
+"file"
+msgstr ""
+"Tải xuống phương tiện ở các tệp .part riêng biệt thay vì trực tiếp vào tệp "
+"đầu ra"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:175
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:75
+msgid "Use SponsorBlock for YouTube"
+msgstr "Sử dụng SponsorBlock với YouTube"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:176
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:76
+msgid "Try to remove sponsored segments from videos"
+msgstr "Cố gắng xóa các phân đoạn được tài trợ khỏi video"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:185
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:79
+msgid "Limit Download Speed"
+msgstr "Giới hạn tốc độ tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:190
+msgid "Speed Limit (KiB/s)"
+msgstr "Giới hạn tốc độ (KiB/s)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:208
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:83
+msgid "Proxy URL"
+msgstr "URL của proxy"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:217
+#, fuzzy
+msgid "Cookies File"
+msgstr "Tệp cookie"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:228
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:244
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:88
+msgid "Select Cookies File"
+msgstr "Chọn tệp cookie"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:237
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:87
+msgid "Clear Cookies File"
+msgstr "Xóa tệp cookie"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:246
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:89
+msgid "Cookies from Browser"
+msgstr "Cookie từ trình duyệt"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:256
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:91
+msgid "aria2c"
+msgstr "aria2c"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:257
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:93
+msgid ""
+"An alternative downloader that may be faster in some regions compared to yt-"
+"dlp's native downloader"
+msgstr ""
+"Trình tải xuống thay thế có thể nhanh hơn ở một số khu vực so với trình tải "
+"xuống gốc của yt-dlp"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:260
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:92
+msgid "Use aria2c"
+msgstr "Sử dụng aria2c"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:269
+#, fuzzy
+msgid "Max Connections Per Server (-x)"
+msgstr "Số kết nối tối đa đối với mỗi máy chủ (-x)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:286
+#, fuzzy
+msgid "Minimum Split Size (-k)"
+msgstr "Kích thước tách tối thiểu (-k)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:287
+msgid "The minimum size of which to split a file (in MiB)"
+msgstr "Kích thước tối thiểu để chia một tệp (tính bằng MiB)"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:306
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:310
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:33
+msgid "Converter"
+msgstr "Bộ chuyển đổi"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:313
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:100
+msgid "Embed Metadata"
+msgstr "Nhúng metadata"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:323
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:103
+msgid "Remove Source Data"
+msgstr "Xóa dữ liệu nguồn"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:324
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:104
+msgid "Clear metadata fields containing identifying download information"
+msgstr "Xóa các trường siêu dữ liệu chứa thông tin tải xuống nhận dạng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:334
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:107
+msgid "Embed Thumbnails"
+msgstr "Nhúng hình thu nhỏ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:335
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:108
+msgid ""
+"If the file type does not support embedding, the thumbnail will be written "
+"to a separate image file"
+msgstr ""
+"Nếu loại tệp không hỗ trợ nhúng thì hình thu nhỏ sẽ được ghi vào file ảnh "
+"riêng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:345
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:111
+msgid "Crop Audio Thumbnails"
+msgstr "Cắt hình thu nhỏ âm thanh"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:346
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:112
+msgid "Crop thumbnails of audio files to squares"
+msgstr "Cắt hình thu nhỏ của tệp âm thanh thành hình vuông"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:356
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:115
+msgid "Embed Chapters"
+msgstr "Nhúng chương"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:365
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:118
+msgid "Embed Subtitles"
+msgstr "Nhúng phụ đề"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:366
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:119
+msgid ""
+"If disabled or if embedding is not supported, downloaded subtitles will be "
+"saved to separate files"
+msgstr ""
+"Nếu bị tắt hoặc nếu tính năng nhúng không được hỗ trợ, phụ đề đã tải xuống "
+"sẽ được lưu vào các tệp riêng biệt"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:375
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:122
+msgid "FFmpeg Threads"
+msgstr "Luồng FFmpeg"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:376
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:123
+msgid "Limit the number of threads used by ffmpeg"
+msgstr "Giới hạn số luồng được ffmpeg sử dụng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:387
+msgid "Postprocessing Arguments"
+msgstr "Đối số xử lý hậu kỳ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:388
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:126
+msgid "Arguments will be shown for selection in the add download dialog"
+msgstr "Các đối số sẽ được hiển thị để lựa chọn trong hộp thoại thêm tải xuống"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:390
+msgid "Add Postprocessing Argument"
+msgstr "Thêm đối số xử lý hậu kỳ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:404
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:128
+msgid "Argument"
+msgstr "Đối số"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:423
+#, fuzzy
+msgid "Post Processor"
+msgstr "Xử lý hậu kỳ"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:427
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:133
+msgid "Executable"
+msgstr "Có thể thực thi"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/PreferencesDialog.blp:431
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:134
+msgid "Args"
+msgstr "Đối số"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:6
+msgctxt "Shortcut"
+msgid "Application"
+msgstr "Ứng dụng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:19
+#, fuzzy
+msgid "About Application"
+msgstr "Ứng dụng"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:24
+msgid "Quit"
+msgstr "Thoát"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:30
+#, fuzzy
+msgid "Folder"
+msgstr "Mở thư mục"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:33
+#, fuzzy
+msgid "Open Folder"
+msgstr "Thư mục lưu"
+
+#: Nickvision.Parabolic.GNOME/Blueprints/ShortcutsDialog.blp:38
+#, fuzzy
+msgid "Close Folder"
+msgstr "Thư mục lưu"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:95
+msgid "Starting"
+msgstr "Bắt đầu"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:100
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:166
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:167
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:141
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:142
+msgid "Unknown"
+msgstr "Không xác định"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:122
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:128
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:258
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:301
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:106
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:264
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:198
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:261
+msgid "Error"
+msgstr "Lỗi"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:130
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:102
+msgid "Success"
+msgstr "Thành công"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:139
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:111
+msgid "Paused"
+msgstr "Tạm dừng"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:142
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:114
+msgid "Resume"
+msgstr "Tiếp tục"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:156
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:127
+msgid "Processing"
+msgstr "Đang xử lý"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:160
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:133
+#, csharp-format
+msgid "Sleeping for {0}"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:164
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:139
+#, fuzzy, csharp-format
+msgid "{0}% Complete • {1} • {2} Remaining"
+msgstr "{} • {}"
+
+#: Nickvision.Parabolic.GNOME/Controls/DownloadRow.cs:196
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:170
+msgid "Stopped"
+msgstr "Đã dừng"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:244
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:246
+msgid "TXT Files (*.txt)"
+msgstr "Tệp TXT (*.txt)"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:312
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:405
+msgid "No Subtitles Available"
+msgstr "Không có phụ đề"
+
+#: Nickvision.Parabolic.GNOME/Views/AddDownloadDialog.cs:390
+msgid "Properties"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:74
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:78
+#, fuzzy
+msgid "Clear All History?"
+msgstr "Xóa lịch sử"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:74
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:79
+#, fuzzy
+msgid ""
+"Are you sure you want to clear all download history? This action is "
+"irreversible"
+msgstr "Bạn có chắc chắn muốn xóa thông tin xác thực này không?"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:75
+#, fuzzy
+msgid "Clear"
+msgstr "Xóa"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:76
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:155
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:335
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:59
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:162
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:212
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:33
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:129
+msgid "Cancel"
+msgstr "Hủy"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:104
+msgid "Download Again"
+msgstr "Tải lại"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:115
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:71
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:154
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:206
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:334
+msgid "Delete"
+msgstr "Xóa"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:121
+#, fuzzy, csharp-format
+msgid "Downloaded On: {0}"
+msgstr "Đang tải xuống {}%"
+
+#: Nickvision.Parabolic.GNOME/Views/HistoryDialog.cs:132
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:54
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:56
+#, fuzzy
+msgid "No History"
+msgstr "Lịch sử"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:66
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:147
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:201
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:327
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:86
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:28
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:30
+#, fuzzy
+msgid "No Credentials"
+msgstr "Chứng chỉ"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:129
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:302
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:108
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:200
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:263
+msgid "OK"
+msgstr "Đồng ý"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:153
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:124
+msgid "Delete Credential?"
+msgstr "Xóa thông tin xác thực?"
+
+#: Nickvision.Parabolic.GNOME/Views/KeyringDialog.cs:153
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:125
+#, fuzzy
+msgid ""
+"Are you sure you want to delete this credential? This action is irreversible"
+msgstr "Bạn có chắc chắn muốn xóa thông tin xác thực này không?"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:165
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:114
+msgid "Don't show this message again"
+msgstr "Đừng hiển thị thông báo này nữa"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:166
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:118
+msgid "Legal Copyright Disclaimer"
+msgstr "Tuyên bố từ chối trách nhiệm về bản quyền hợp pháp"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:166
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:127
+msgid ""
+"Videos on YouTube and other sites may be subject to DMCA protection. The "
+"authors of Parabolic do not endorse, and are not responsible for, the use of "
+"this application in means that will violate these laws."
+msgstr ""
+"Video trên YouTube và các trang web khác có thể được bảo vệ theo DMCA. Các "
+"tác giả của Parabolic không xác nhận và không chịu trách nhiệm về việc sử "
+"dụng ứng dụng này theo cách vi phạm các luật này."
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:167
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:133
+msgid "I understand"
+msgstr "Tôi hiểu"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:179
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:148
+#, fuzzy
+msgid "Recover Downloads?"
+msgstr "Đã khôi phục tải xuống {}"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:179
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:149
+#, fuzzy
+msgid ""
+"There are downloads available to recover from when Parabolic crashed. Would "
+"you like to download them again?"
+msgstr ""
+"Có sẵn các bản tải xuống để khôi phục khi Parabolic gặp sự cố. Parabolic sẽ "
+"cố gắng tải chúng lại."
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:180
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:211
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:126
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:150
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:182
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:224
+msgid "Yes"
+msgstr "Có"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:181
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:212
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:127
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:151
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:183
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:225
+msgid "No"
+msgstr "Không"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:210
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:181
+#, fuzzy
+msgid ""
+"There are downloads still in progress. Would you like to stop them and exit?"
+msgstr ""
+"Có quá trình tải xuống đang diễn ra. Việc thoát sẽ dừng tất cả quá trình tải "
+"xuống."
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:240
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:93
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:246
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:252
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:245
+msgid "Update"
+msgstr "Cập nhật"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:245
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:364
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:406
+#, fuzzy, csharp-format
+msgid "Downloading update: {0}%"
+msgstr "Đang tải xuống bản cập nhật"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:255
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:258
+msgid "Details"
+msgstr ""
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:260
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:22
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:275
+msgid "Close"
+msgstr "Đóng"
+
+#: Nickvision.Parabolic.GNOME/Views/MainWindow.cs:410
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:77
+msgid "GitHub Repo"
+msgstr "GitHub Repo"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:134
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:263
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:86
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:157
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:213
+msgid "No file selected"
+msgstr "Không có tệp nào được chọn"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:221
+msgid "No Arguments"
+msgstr "Không có đối số"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:333
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:222
+msgid "Delete Argument?"
+msgstr "Xóa đối số?"
+
+#: Nickvision.Parabolic.GNOME/Views/PreferencesDialog.cs:333
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:223
+#, fuzzy
+msgid ""
+"Are you sure you want to delete this post-processor argument? This action is "
+"irreversible"
+msgstr "Bạn có chắc chắn muốn xóa thông tin xác thực này không?"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:47
+msgid "Use manual credential"
+msgstr "Dùng thông tin xác thực thủ công"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:59
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:61
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:73
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:96
+#: Nickvision.Parabolic.Shared/Models/Format.cs:322
+#: Nickvision.Parabolic.Shared/Models/Format.cs:323
+msgid "None"
+msgstr "Không"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:125
+msgid "An error occurred while adding playlist downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:181
+msgid "An error occurred while adding the single download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:197
+msgid "No media was found at the provided URL"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:226
+#: Nickvision.Parabolic.Shared/Models/Format.cs:320
+#: Nickvision.Parabolic.Shared/Models/Format.cs:321
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:32
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:74
+msgid "Worst"
+msgstr "Thấp nhất"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:227
+#: Nickvision.Parabolic.Shared/Models/Format.cs:318
+#: Nickvision.Parabolic.Shared/Models/Format.cs:319
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:28
+#: Nickvision.Parabolic.Shared/Models/VideoResolution.cs:70
+msgid "Best"
+msgstr "Cao nhất"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:241
+msgid "Video (Generic)"
+msgstr "Video (Chung)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:242
+msgid "MP4 (Video)"
+msgstr "MP4 (Video)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:243
+msgid "WEBM (Video)"
+msgstr "Video"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:244
+msgid "MKV (Video)"
+msgstr "MKV (Video)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:245
+msgid "MOV (Video)"
+msgstr "MOV (Video)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:246
+msgid "AVI (Video)"
+msgstr "AVI (Video)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:248
+msgid "Audio (Generic)"
+msgstr "Âm thanh (Chung)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:249
+msgid "MP3 (Audio)"
+msgstr "MP3 (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:250
+msgid "M4A (Audio)"
+msgstr "M4A (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:251
+msgid "OPUS (Audio)"
+msgstr "OPUS (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:252
+msgid "FLAC (Audio)"
+msgstr "FLAC (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:253
+msgid "WAV (Audio)"
+msgstr "WAV (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:254
+msgid "OGG (Audio)"
+msgstr "OPUS (Âm thanh)"
+
+#: Nickvision.Parabolic.Shared/Controllers/AddDownloadDialogController.cs:275
+msgid "An error occurred while discovering media"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:34
+#, fuzzy
+msgid "A credential with that name already exists"
+msgstr "Thông tin xác thực có tên này đã tồn tại."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:38
+#, fuzzy
+msgid "The name of the credential cannot be empty"
+msgstr "Đối số không được để trống."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:42
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:72
+#, fuzzy
+msgid "Either the credential username or password must be set"
+msgstr "Cả tên người dùng và mật khẩu đều không được để trống."
+
+#: Nickvision.Parabolic.Shared/Controllers/KeyringViewController.cs:68
+#, fuzzy
+msgid "A credential with that name does not exist"
+msgstr "Đã tồn tại một đối số có tên này."
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:87
+msgid "Parabolic"
+msgstr "Parabolic"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:88
+#, fuzzy
+msgid "Download web video and audio."
+msgstr "Tải video và audio web"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:90
+msgid "Matrix Chat"
+msgstr "Nhắn tin Matrix"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:92
+#, fuzzy
+msgid "Contributors on GitHub ❤️"
+msgstr "Người đóng góp trên GitHub"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:94
+msgid "Fyodor Sobolev"
+msgstr "Fyodor Sobolev"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:96
+msgid "David Lapshin"
+msgstr "David Lapshin"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:97
+#, fuzzy
+msgid "translation-credits"
+msgstr ""
+"Kinten Le <kinten108101@protonmail.com>\n"
+"jack74593 <jack74593@proton.me>\n"
+"Vietnam Linux L10n <https://github.com/linux-l10n-vi>\n"
+"Loc Huynh <https://github.com/hthienloc>"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:273
+#, fuzzy, csharp-format
+msgid "New {0} update available: {1}"
+msgstr "Đã có bản cập nhật"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:280
+#, fuzzy, csharp-format
+msgid "New yt-dlp update available: {0}"
+msgstr "Đã ra bản cập nhật mới."
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:287
+#, fuzzy
+msgid "No update available"
+msgstr "Đã có bản cập nhật"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:299
+msgid "An error occurred while clearing completed downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:316
+msgid "An error occurred while clearing recoverable downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:332
+msgid "An error occurred while clearing queued downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:365
+msgid "An error occurred while pausing the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:382
+msgid "An error occurred while recovering downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:398
+msgid "An error occurred while resuming the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:415
+msgid "An error occurred while retrying failed downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:431
+msgid "An error occurred while retrying the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:448
+msgid "An error occurred while stopping all downloads"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:464
+msgid "An error occurred while stopping the download"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:478
+#, fuzzy
+msgid "Unable to download and install the update"
+msgstr "Không thể tải và cài đặt bản cập nhật"
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:487
+#, csharp-format
+msgid "yt-dlp {0} installed successfully"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/MainWindowController.cs:491
+#, fuzzy
+msgid "Unable to download and install the yt-dlp update"
+msgstr "Không thể tải và cài đặt bản cập nhật"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:42
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:109
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:123
+msgid "Any"
+msgstr "Bất kì"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:43
+msgid "FLAC (ALAC)"
+msgstr "FLAC (ALAC)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:44
+msgid "WAV (AIFF)"
+msgstr "WAV (AIFF)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:52
+msgid "System"
+msgstr "Hệ thống"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:62
+msgid "Brave"
+msgstr "Brave"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:63
+msgid "Chrome"
+msgstr "Chrome"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:64
+msgid "Chromium"
+msgstr "Chromium"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:65
+msgid "Edge"
+msgstr "Edge"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:66
+msgid "Firefox"
+msgstr "Firefox"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:67
+msgid "Opera"
+msgstr "Opera"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:68
+msgid "Vivaldi"
+msgstr "Vivaldi"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:69
+msgid "Whale"
+msgstr "Whale"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:85
+msgid "Never"
+msgstr "Không bao giờ"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:86
+#, fuzzy
+msgid "1 Day"
+msgstr "1 ngày"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:87
+#, fuzzy
+msgid "1 Week"
+msgstr "1 tuần"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:88
+#, fuzzy
+msgid "1 Month"
+msgstr "1 tháng"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:89
+#, fuzzy
+msgid "3 Months"
+msgstr "1 tháng"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:90
+#, fuzzy
+msgid "6 Months"
+msgstr "1 tháng"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:91
+msgid "1 Year"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:92
+msgid "Forever"
+msgstr "Mãi mãi"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:117
+msgctxt "Theme"
+msgid "Light"
+msgstr "Sáng"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:118
+msgctxt "Theme"
+msgid "Dark"
+msgstr "Tối"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:119
+msgctxt "Theme"
+msgid "System"
+msgstr "Hệ thống"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:126
+msgid "H.264 (AVC)"
+msgstr "H.264 (AVC)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:127
+msgid "H.265 (HEVC)"
+msgstr "H.265 (HEVC)"
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:330
+#, fuzzy
+msgid "An argument with that name already exists"
+msgstr "Đã tồn tại một đối số có tên này."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:334
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:368
+#, fuzzy
+msgid "The name of the argument cannot be empty"
+msgstr "Đối số không được để trống."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:338
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:372
+#, fuzzy
+msgid "The arguments of the argument cannot be empty"
+msgstr "Đối số không được để trống."
+
+#: Nickvision.Parabolic.Shared/Controllers/PreferencesViewController.cs:364
+#, fuzzy
+msgid "An argument with that name does not exist"
+msgstr "Đã tồn tại một đối số có tên này."
+
+#: Nickvision.Parabolic.Shared/Models/Download.cs:90
+#, fuzzy
+msgid "The file already exists and overwriting is disabled."
+msgstr "LỖI: Tệp đã tồn tại và tính năng ghi đè bị tắt."
+
+#: Nickvision.Parabolic.Shared/Models/Download.cs:115
+msgid "Starting download..."
+msgstr "Đang bắt đầu tải xuống..."
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:231
+#: Nickvision.Parabolic.Shared/Models/Format.cs:270
+msgid "Audio Description"
+msgstr "Mô tả âm thanh"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:301
+#, fuzzy, csharp-format
+msgid "{0:0.00} GiB"
+msgstr "{:.2f} GiB"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:305
+#, fuzzy, csharp-format
+msgid "{0:0.00} MiB"
+msgstr "{:.2f} MiB"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:309
+#, fuzzy, csharp-format
+msgid "{0:0.00} KiB"
+msgstr "{:.2f} KiB"
+
+#: Nickvision.Parabolic.Shared/Models/Format.cs:313
+#, csharp-format
+msgid "{0:0.00} B"
+msgstr ""
+
+#: Nickvision.Parabolic.Shared/Models/SubtitleLanguage.cs:49
+#, fuzzy, csharp-format
+msgid "{0} (Auto-generated)"
+msgstr "Tự tạo"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:21
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:417
+#, fuzzy, csharp-format
+msgid "About {0}"
+msgstr "Thông tin"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:25
+msgid "Changelog"
+msgstr "Nhật ký thay đổi"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:26
+msgid "Debugging"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:27
+#, fuzzy
+msgid "Credits"
+msgstr "Danh đề"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:33
+msgid "Copy Debug Information"
+msgstr "Chép thông tin debug"
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:37
+#, csharp-format
+msgid ""
+"Developers:\n"
+"{0}\n"
+"\n"
+"Designers:\n"
+"{1}\n"
+"\n"
+"Artists:\n"
+"{2}"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Controls/AboutDialog.xaml.cs:41
+#, csharp-format
+msgid ""
+"Developers:\n"
+"{0}\n"
+"\n"
+"Designers:\n"
+"{1}\n"
+"\n"
+"Artists:\n"
+"{2}\n"
+"\n"
+"Translators:\n"
+"{3}"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Controls/DownloadRow.xaml.cs:43
+msgid "Log"
+msgstr "Nhật ký"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:63
+msgid "Enter media url here"
+msgstr "Nhập url phương tiện ở đây"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:69
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:39
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:98
+msgid "Enter username here"
+msgstr "Nhập tên người dùng ở đây"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:71
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:41
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:99
+msgid "Enter password here"
+msgstr "Nhập mật khẩu vào đây"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:74
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:87
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:111
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:121
+msgid "Warning"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:75
+msgid ""
+"Parabolic will download media based off of previously configured options and "
+"sensible defaults. Options including save folder, format, and subtitle "
+"selection will not be shown."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:88
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:112
+#, fuzzy
+msgid ""
+"Generic types do not support embedding thumbnails and subtitles. If "
+"necessary, please select a specific type that is known to support embedding "
+"to prevent separate files from being written."
+msgstr ""
+"Các loại tệp chung không hỗ trợ đầy đủ việc nhúng hình thu nhỏ và phụ đề. "
+"Vui lòng chọn loại tệp cụ thể được biết là có hỗ trợ nhúng để ngăn việc ghi "
+"các tệp riêng biệt."
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:91
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:123
+#, fuzzy
+msgid "No Subtitles"
+msgstr "Phụ đề"
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:92
+msgid "No subtitles were found for this media."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:122
+msgid ""
+"Numbering will be applied to titles of selected items in succession on "
+"download."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:124
+msgid "No subtitles were found in this playlist."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/AddDownloadDialog.xaml.cs:210
+#, fuzzy
+msgid "Configure Download"
+msgstr "Tải xuống"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:34
+msgid "Sort"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:52
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:27
+#, fuzzy
+msgid "Search..."
+msgstr "Tìm kiếm"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:53
+msgid "Please wait..."
+msgstr "Vui lòng đợi..."
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:55
+#, fuzzy
+msgid "There are no downloads in your history"
+msgstr "Khi đã tải xong tất cả"
+
+#: Nickvision.Parabolic.WinUI/Views/HistoryPage.xaml.cs:57
+msgid "There are no downloads found with the current filters"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:29
+#, fuzzy
+msgid "There are no credentials in your keyring"
+msgstr "Quản lý credentials trong keyring của bạn."
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:31
+msgid "There are no credentials found with the current filters"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:35
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:131
+msgid "Enter name here"
+msgstr "Nhập tên vào đây"
+
+#: Nickvision.Parabolic.WinUI/Views/KeyringPage.xaml.cs:37
+msgid "Enter url here"
+msgstr "Nhập url vào đây"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:69
+msgid "Preview"
+msgstr "Xem trước"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:70
+msgid "Home"
+msgstr "Trang chủ"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:74
+#, fuzzy
+msgid "Updating"
+msgstr "Cập nhật"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:75
+msgid "Help"
+msgstr "Trợ giúp"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:76
+msgid "Check for Updates"
+msgstr "Kiểm tra bản cập nhật"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:78
+msgid "Report a Bug"
+msgstr "Báo lỗi"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:79
+msgid "Discussions"
+msgstr "Thảo luận"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:29
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:97
+#, fuzzy
+msgid "Credential Required"
+msgstr "Cần có thông tin xác thực"
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:100
+msgid "Submit"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/MainWindow.xaml.cs:313
+#, csharp-format
+msgid "A credential is required to continue the download of \"{0}\"."
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:40
+msgid "Update Parabolic and dependencies, such as yt-dlp, to beta versions"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:41
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:45
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:52
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:56
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:60
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:73
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:77
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:80
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:94
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:101
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:105
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:109
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:113
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:116
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:120
+msgid "On"
+msgstr "Bật"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:42
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:46
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:53
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:57
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:61
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:74
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:78
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:81
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:95
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:102
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:106
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:110
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:114
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:117
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:121
+msgid "Off"
+msgstr "Tắt"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:50
+msgid "Max Number of Active Downloads"
+msgstr "Số lượt tải xuống hoạt động tối đa"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:82
+msgid "Speed Limit"
+msgstr "Giới hạn tốc độ"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:84
+msgid "Enter proxy url here"
+msgstr "Nhập url proxy ở đây"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:85
+#, fuzzy
+msgid "Cookies from File"
+msgstr "Tệp cookie"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:96
+#, fuzzy
+msgid "Max Connections Per Server"
+msgstr "Số kết nối tối đa đối với mỗi máy chủ (-x)"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:97
+msgid "Corresponds to -x option"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:98
+#, fuzzy
+msgid "Minimum Split Size (MiB)"
+msgstr "Kích thước tách tối thiểu (-k)"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:99
+msgid "Corresponds to -k option"
+msgstr ""
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:125
+#, fuzzy
+msgid "Post-Processor Arguments"
+msgstr "Đối số bộ xử lý hậu kì"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:132
+#, fuzzy
+msgid "Post-Processor"
+msgstr "Xử lý hậu kỳ"
+
+#: Nickvision.Parabolic.WinUI/Views/SettingsPage.xaml.cs:135
+#, fuzzy
+msgid "Enter args here"
+msgstr "Nhập đối số ở đây"
+
+#, fuzzy, csharp-format
+#~ msgid "{0} • {1}"
+#~ msgstr "{} • {}"
+
+#, fuzzy
+#~ msgid "close"
+#~ msgstr "Đóng"
+
+#, fuzzy, csharp-format
+#~ msgid "{0} downloads remaining"
+#~ msgstr "Không có mục tải xuống nào đang chạy"
+
+#, fuzzy
+#~ msgid "One Day"
+#~ msgstr "1 ngày"
+
+#, fuzzy
+#~ msgid "One Week"
+#~ msgstr "1 tuần"
+
+#, fuzzy
+#~ msgid "One Month"
+#~ msgstr "1 tháng"
+
+#~ msgid "Three Months"
+#~ msgstr "3 tháng"
+
+#, fuzzy
+#~ msgid "There are no downloads added"
+#~ msgstr "Khi đã tải xong tất cả"
+
+#, fuzzy
+#~ msgid "File"
+#~ msgstr "Tên Tệp"
+
+#~ msgid "Exit"
+#~ msgstr "Thoát"
+
+#, fuzzy
+#~ msgid "Add a download to get started"
+#~ msgstr "Thêm một tài khoản để bắt đầu."
+
+#~ msgid "Arguments"
+#~ msgstr "Đối số"
+
+#, fuzzy
+#~ msgid "The name cannot be empty."
+#~ msgstr "Tên đối số không được để trống."
+
+#~ msgid "Manage"
+#~ msgstr "Quản lý"
+
+#~ msgid "Postprocessing"
+#~ msgstr "Xử lý hậu kỳ"
+
+#, fuzzy
+#~ msgid "Add Argument"
+#~ msgstr "Chỉnh sửa đối số"
+
+#~ msgid "Edit Argument"
+#~ msgstr "Chỉnh sửa đối số"
+
+#~ msgid "Delete Argument"
+#~ msgstr "Xóa đối số"
+
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "{}"
+#~ msgstr ""
+#~ "Lỗi trong quá trình xác thực yt-dlp:\n"
+#~ "{}"
+
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "<span font_family='monospace'>{}</span>"
+#~ msgstr ""
+#~ "Lỗi trong quá trình xác thực yt-dlp:\n"
+#~ "<span font_family='monospace'>{}</span>"
+
+#~ msgid "Error during download validation: {}"
+#~ msgstr "Lỗi trong quá trình xác thực tải xuống: {}"
+
+#~ msgid "Error attempting to add download: {}"
+#~ msgstr "Lỗi thêm nội dung tải xuống: {}"
+
+#~ msgid "Error attempting to recover downloads: {}"
+#~ msgstr "Lỗi hồi phục lại các tệp tải xuống: {}"
+
+#~ msgid "Download Finished"
+#~ msgstr "Đã tải xong"
+
+#~ msgid "{} has finished downloading"
+#~ msgstr "{} đã tải xuống xong"
+
+#~ msgid "Download Failed"
+#~ msgstr "Tải xuống không thành công"
+
+#~ msgid "{} has finished with an error"
+#~ msgstr "\"{0}\" đã tải xong nhưng bị lỗi"
+
+#~ msgid "0 B/s"
+#~ msgstr "0 B/s"
+
+#~ msgid "{:.2f} GiB/s"
+#~ msgstr "{:.2f} GiB/s"
+
+#~ msgid "{:.2f} MiB/s"
+#~ msgstr "{:.2f} MiB/s"
+
+#~ msgid "{:.2f} KiB/s"
+#~ msgstr "{:.2f} KiB/s"
+
+#~ msgid "{:.2f} B/s"
+#~ msgstr "{:.2f} B/s"
+
+#~ msgid "Unknown time left"
+#~ msgstr "Thời gian còn lại không xác định"
+
+#~ msgid "0 seconds"
+#~ msgstr "0 giây"
+
+#~ msgid "{} hour"
+#~ msgid_plural "{} hours"
+#~ msgstr[0] "{} giờ"
+
+#~ msgid "{} and "
+#~ msgstr "{} và "
+
+#~ msgid "{} minute"
+#~ msgid_plural "{} minutes"
+#~ msgstr[0] "{} phút"
+
+#~ msgid "{} second"
+#~ msgid_plural "{} seconds"
+#~ msgstr[0] "{} giây"
+
+#~ msgid "{} left"
+#~ msgid_plural "{} left"
+#~ msgstr[0] "{} còn lại"
+
+#~ msgid "{:.2f} B"
+#~ msgstr "{:.2f} B"
+
+#~ msgid "Unable to download yt-dlp update"
+#~ msgstr "Không thể tải xuống bản cập nhật yt-dlp"
+
+#~ msgid "Validate"
+#~ msgstr "Xác thực"
+
+#~ msgid "Use Batch File"
+#~ msgstr "Dùng file Batch"
+
+#~ msgid "Authenticate"
+#~ msgstr "Xác thực"
+
+#~ msgid "Use your previous download options for this download"
+#~ msgstr "Sử dụng cấu hình trước cho lần tải này"
+
+#~ msgid "Validating"
+#~ msgstr "Đang xác thực"
+
+#~ msgid ""
+#~ "Generic file types do not fully support embedding thumbnails and "
+#~ "subtitles.\n"
+#~ "Please select a specific file type that is known to support embedding\n"
+#~ "to prevent separate files from being written."
+#~ msgstr ""
+#~ "Những loại tệp chung không hỗ trợ thumbnail và phụ đề.\n"
+#~ "Vui lòng chọn loại tệp có hỗ trợ\n"
+#~ "để tránh các file khác bị ghi đè."
+
+#~ msgid "Advanced Options"
+#~ msgstr "Tùy chọn nâng cao"
+
+#~ msgid "Revert to Original"
+#~ msgstr "Quay lại về ban đầu"
+
+#~ msgid ""
+#~ "Generic file types do not fully support embedding thumbnails and writing "
+#~ "playlist files. Please select a specific file type that is known to "
+#~ "support embedding to prevent separate files from being written."
+#~ msgstr ""
+#~ "Các loại tệp chung không hỗ trợ đầy đủ việc nhúng hình thu nhỏ và viết "
+#~ "tệp danh sách phát. Vui lòng chọn loại tệp cụ thể được biết là có hỗ trợ "
+#~ "nhúng để ngăn việc ghi các tệp riêng biệt."
+
+#~ msgid ""
+#~ "Will be ignored for media in batch files that provide save folder paths."
+#~ msgstr ""
+#~ "Sẽ bị bỏ qua đối với các tệp phương tiện trong tệp hàng loạt có cung cấp "
+#~ "đường dẫn thư mục lưu."
+
+#~ msgid "Playlist Items"
+#~ msgstr "Mục trong danh sách phát"
+
+#~ msgid "Use"
+#~ msgstr "Sử dụng"
+
+#~ msgid "No Credentials Found"
+#~ msgstr "Không tìm thấy thông tin xác thực"
+
+#~ msgid "Add Credential"
+#~ msgstr "Thêm thông tin xác thực"
+
+#~ msgid "Updates"
+#~ msgstr "Cập nhật"
+
+#~ msgid "Update Available"
+#~ msgstr "Cập nhật có sẵn"
+
+#~ msgid "Stop All Downloads"
+#~ msgstr "Dừng tất cả mục tải xuống"
+
+#~ msgid "Clear Queued Downloads"
+#~ msgstr "Xóa tất cả lượt tải xuống trong hàng chờ"
+
+#~ msgid "Retry Failed Downloads"
+#~ msgstr "Thử lại các lượt tải xuống thất bại"
+
+#~ msgid "No History Available"
+#~ msgstr "Không có lịch sử"
+
+#~ msgid "No Downloads Running"
+#~ msgstr "Không có tải xuống nào đang chạy"
+
+#~ msgid "No Downloads Queued"
+#~ msgstr "Không có lượt tải xuống nào được xếp hàng chờ"
+
+#~ msgid "No Downloads Completed"
+#~ msgstr "Không có lượt tải xuống nào được hoàn thành"
+
+#~ msgid "Log copied to clipboard"
+#~ msgstr "Đã sao chép nhật ký vào bảng nhớ tạm"
+
+#~ msgid "{} items"
+#~ msgstr "{} mục"
+
+#~ msgid ""
+#~ "{} needs a credential to download.\n"
+#~ "Please select or enter one to use."
+#~ msgstr ""
+#~ "{} cần có thông tin xác thực để tải xuống.\n"
+#~ "Vui lòng chọn hoặc nhập một để sử dụng."
+
+#~ msgid "Keyring is not saving to disk. Changes will be lost."
+#~ msgstr "Keyring không được lưu vào đĩa. Những thay đổi sẽ bị mất."
+
+#~ msgid "Modify"
+#~ msgstr "Thay đổi"
+
+#~ msgid "Name (Empty)"
+#~ msgstr "Tên (trống)"
+
+#~ msgid "Username (Empty)"
+#~ msgstr "Tên người dùng (Trống)"
+
+#~ msgid "Password (Empty)"
+#~ msgstr "Mật khẩu (Trống)"
+
+#~ msgid "URL (Invalid)"
+#~ msgstr "URL (không hợp lệ)"
+
+#~ msgid "Name (Exists)"
+#~ msgstr "Tên (Tồn tại)"
+
+#~ msgid "Credential (Database Error)"
+#~ msgstr "Thông tin xác thực (Lỗi cơ sở dữ liệu)"
+
+#~ msgid "Exit?"
+#~ msgstr "Thoát?"
+
+#~ msgid "Ok"
+#~ msgstr "Ok"
+
+#~ msgid "{} version {} is available to download and install"
+#~ msgstr "{} phiên bản {} có sẵn để tải xuống và cài đặt"
+
+#~ msgid "Update completed successfully"
+#~ msgstr "Cập nhật hoàn tất thành công"
+
+#~ msgid "Are you sure you want to delete this argument?"
+#~ msgstr "Bạn có chắc chắn muốn xóa đối số này?"
+
+#~ msgid "Args (Empty)"
+#~ msgstr "Đối số (Trống)"
+
+#~ msgid "Show Log"
+#~ msgstr "Hiện nhật ký"
+
+#~ msgid "Open Containing Folder"
+#~ msgstr "Mở thư mục chứa"
+
+#~ msgid "Media"
+#~ msgstr "Phương tiện"
+
+#~ msgid "Split Video by Chapters"
+#~ msgstr "Chia video theo chương"
+
+#~ msgid "Use manual credentials"
+#~ msgstr "Sử dụng thông tin xác thực thủ công"
+
+#~ msgid "Items ({})"
+#~ msgstr "Mục ({})"
+
+#~ msgid ""
+#~ "{} needs a credential to download. Please select or enter one to use."
+#~ msgstr ""
+#~ "{} cần có thông tin xác thực để tải xuống. Vui lòng chọn hoặc nhập một để "
+#~ "sử dụng."
+
+#~ msgid ""
+#~ "The keyring is not saving changes to disk. Any changes made will be lost"
+#~ msgstr ""
+#~ "Keyring không lưu các thay đổi vào đĩa. Mọi thay đổi được thực hiện sẽ bị "
+#~ "mất"
+
+#~ msgid "New Credential"
+#~ msgstr "Thông tin xác thực mới"
+
+#~ msgid "The credential name cannot be empty."
+#~ msgstr "Tên thông tin xác thực không được để trống."
+
+#~ msgid "The provided url is invalid."
+#~ msgstr "Url được cung cấp không hợp lệ."
+
+#~ msgid "There was an unknown error adding the credential to the keyring."
+#~ msgstr ""
+#~ "Đã xảy ra lỗi không xác định khi thêm thông tin xác thực vào keyring."
+
+#~ msgid "Edit Credential"
+#~ msgstr "Chỉnh sửa thông tin xác thực"
+
+#~ msgid "Save"
+#~ msgstr "Lưu"
+
+#~ msgid "Delete Credential"
+#~ msgstr "Xóa thông tin xác thực"
+
+#~ msgid "Start"
+#~ msgstr "Bắt đầu"
+
+#~ msgid "Documentation"
+#~ msgstr "Tài liệu"
+
+#~ msgid "You're up to date"
+#~ msgstr "Bạn đang dùng phiên bản mới nhất"
+
+#~ msgid ""
+#~ "We will let you know once app or yt-dlp updates are available to install"
+#~ msgstr ""
+#~ "Chúng tôi sẽ cho bạn biết khi có bản cập nhật ứng dụng hoặc yt-dlp để cài "
+#~ "đặt"
+
+#~ msgid "Downloading the update"
+#~ msgstr "Đang tải xuống bản cập nhật"
+
+#~ msgid "Check for pre-release (beta) versions of {}"
+#~ msgstr "Kiểm tra các phiên bản tiền phát hành (beta) của {}"
+
+#~ msgid "Version {}"
+#~ msgstr "Phiên bản {}"
+
+#~ msgid "The installer will start once the download is complete"
+#~ msgstr "Trình cài đặt sẽ bắt đầu sau khi quá trình tải xuống hoàn tất"
+
+#~ msgid "Debug information copied to clipboard"
+#~ msgstr "Đã sao chép thông tin gỡ lỗi vào bảng nhớ tạm"
+
+#~ msgid "Light"
+#~ msgstr "Sáng"
+
+#~ msgid "Dark"
+#~ msgstr "Tối"
+
+#~ msgid "New Argument"
+#~ msgstr "Đối số mới"
+
+#, fuzzy
+#~ msgid ""
+#~ "Error during yt-dlp validation:\n"
+#~ "```{}```"
+#~ msgstr "Lỗi xác thực tải xuống: {}"
+
+#~ msgid "Error attempting to validate download: {}"
+#~ msgstr "Lỗi xác thực tải xuống: {}"
+
+#~ msgid "Download Finished With Error"
+#~ msgstr "Đã tải xong, có lỗi"
+
+#~ msgid "N/A"
+#~ msgstr "Không có"
+
+#~ msgid "Back"
+#~ msgstr "Quay lại"
+
+#~ msgid ""
+#~ "The update is downloading in the background and will start once it "
+#~ "finishes"
+#~ msgstr "Bản cập nhật đang tải trong nền, và sẽ bắt đầu khi tải xong"
+
+#~ msgid "Automatically Check for Updates"
+#~ msgstr "Tự động kiểm tra bản cập nhật"
+
+#~ msgid "Copy Command to Clipboard"
+#~ msgstr "Chép lệnh vào clipboard"
+
+#~ msgid "Disclaimer"
+#~ msgstr "Lưu ý"
+
+#~ msgid ""
+#~ "The authors of Nickvision Parabolic are not responsible/liable for any "
+#~ "misuse of this program that may violate local copyright/DMCA laws. Users "
+#~ "use this application at their own risk."
+#~ msgstr ""
+#~ "Các tác giả của Nickvision Parabolic không chịu trách nhiệm pháp lý đối "
+#~ "với mọi hành vi lạm dụng chương trình này mà vi phạm luật bản quyền hoặc "
+#~ "luật DMCA sở tại. Người dùng tự chịu rủi ro khi sử dụng ứng dụng này."
+
+#, fuzzy
+#~ msgid "Notification"
+#~ msgstr "Ứng dụng"
+
+#, fuzzy
+#~ msgid "No Download Log"
+#~ msgstr "Đang tải"
+
+#, fuzzy
+#~ msgid "No save folder selected"
+#~ msgstr "Chưa chọn tệp nào"
+
+#, fuzzy
+#~ msgid "Enter file name here"
+#~ msgstr "Nhập tên vào đây"
+
+#, fuzzy
+#~ msgid "Enter start time here"
+#~ msgstr "Nhập thời điểm bắt đầu vào đây"
+
+#, fuzzy
+#~ msgid "Enter end time here"
+#~ msgstr "Nhập thời gian kết thúc vào đây"
+
+#, fuzzy
+#~ msgid "View"
+#~ msgstr "Xem log"
+
+#, fuzzy
+#~ msgid "Downloading (0)"
+#~ msgstr "Đang tải"
+
+#, fuzzy
+#~ msgid "Queued (0)"
+#~ msgstr "Đã đem vào hàng đợi"
+
+#, fuzzy
+#~ msgid "Completed (0)"
+#~ msgstr "Hoàn tất"
+
+#, fuzzy
+#~ msgid "Queued ({})"
+#~ msgstr "Đã đem vào hàng đợi"
+
+#, fuzzy
+#~ msgid "Completed ({})"
+#~ msgstr "Hoàn tất"
+
+#, fuzzy
+#~ msgid "Postprocessing Threads"
+#~ msgstr "Đang xử lý..."
+
+#, fuzzy
+#~ msgid "The limit to apply to downloads with limiting speed enabled."
+#~ msgstr ""
+#~ "Giới hạn này (tính bằng KiB/s) được áp dụng đối với các mục tải xuống có "
+#~ "bật giới hạn tốc độ. Thay đổi giá trị này không ảnh hưởng đến những mục "
+#~ "tải xuống đang chạy."
+
+#, fuzzy
+#~ msgid "Past Downloads"
+#~ msgstr "Downloads"
+
+#, fuzzy
+#~ msgid "No Download History"
+#~ msgstr "Đang tải"
+
+#~ msgid "Downloads Finished"
+#~ msgstr "Các mục tải xuống đã xong"
+
+#, fuzzy
+#~ msgid "All downloads have finished"
+#~ msgstr "Tất cả các lượt tải đều đã hoàn tất."
+
+#~ msgid "Completed Notification Trigger"
+#~ msgstr "Điều kiện phát thông báo hoàn tất"
+
+#, fuzzy
+#~ msgid "For each download"
+#~ msgstr "Cho từng lượt tải"
+
+#, fuzzy
+#~ msgid "Revert"
+#~ msgstr "Không bao giờ"
+
+#, fuzzy
+#~ msgid "Select"
+#~ msgstr "Chọn tất cả"
+
+#, fuzzy
+#~ msgid "Select save folder"
+#~ msgstr "Chọn thư mục lưu"
+
+#, fuzzy
+#~ msgid "Language"
+#~ msgstr "Ngôn ngữ của audio"
+
+#~ msgid "Quality"
+#~ msgstr "Mức chất lượng"
+
+#~ msgid "Default"
+#~ msgstr "Mặc định"
+
+#~ msgid "Download Subtitles"
+#~ msgstr "Tải phụ đề"
+
+#, fuzzy
+#~ msgid "Good"
+#~ msgstr "Xin Chào!"
+
+#~ msgid "Add Download (Ctrl+N)"
+#~ msgstr "Thêm lượt tải (Ctrl+N)"
+
+#, csharp-format
+#~ msgid "{0} download — {1:f1}% ({2})"
+#~ msgid_plural "{0} downloads — {1:f1}% ({2})"
+#~ msgstr[0] "{0} lượt tải — {1:f1}% ({2})"
+
+#~ msgid ""
+#~ "A cookies file can be provided to yt-dlp to allow downloading media that "
+#~ "requires a login."
+#~ msgstr ""
+#~ "Bạn có thể cấp cho yt-dlp một tệp cookie để tải những tệp có yêu cầu đăng "
+#~ "nhập."
+
+#~ msgid "Add Login"
+#~ msgstr "Thêm tài khoản"
+
+#~ msgid "Allow Running In Background"
+#~ msgstr "Cho phép chạy nền"
+
+#~ msgid "Close and Stop Downloads?"
+#~ msgstr "Đóng và dừng tất cả các lượt tải?"
+
+#~ msgid "Comma separated list"
+#~ msgstr "Danh sách được phân tách bởi dấu phẩy"
+
+#~ msgid ""
+#~ "Cookies can be passed to yt-dlp in the form of TXT files. Export cookies "
+#~ "from your browser using the following extensions (use at your own risk):"
+#~ msgstr ""
+#~ "Cookie có thể được truyền vào yt-dlp dưới dạng tệp TXT. Bạn có thể xuất "
+#~ "cookie từ trình duyệt thông qua các extension sau (không đảm bảo an toàn):"
+
+#~ msgid "Cookies File Information"
+#~ msgstr "Thông tin tệp cookie"
+
+#~ msgid "Crop Thumbnail"
+#~ msgstr "Cắt thumbnail"
+
+#, fuzzy
+#~ msgid ""
+#~ "Different sites can use different language code formats for the same "
+#~ "language. You may encounter one of the following three types: two-letter, "
+#~ "two-letter with region, or three-letter. For example, \"en\", \"en-US\" "
+#~ "and \"eng\" are all used for English.\n"
+#~ "Please specify all valid codes for your languages for the best results. "
+#~ "Auto-generated subtitles will also be downloaded if available.\n"
+#~ "\n"
+#~ "You can specify \"all\" instead to download all subtitles, including auto-"
+#~ "generated ones. To exclude auto-generated ones, turn off the option below."
+#~ msgstr ""
+#~ "Trong cùng một ngôn ngữ, các trang có thể dùng định dạng khác nhau để "
+#~ "viết mã ngôn ngữ để xác định ngôn ngữ ấy. Thường thì bạn sẽ bắt gặp một "
+#~ "trong ba loại sau: loại 2 ký tự, loại 2 ký tự kèm vùng, hoặc loại 3 ký "
+#~ "tự. Ví dụ: để xác định tiếng Anh, người ta viết \"en\", \"en-US\" hoặc "
+#~ "\"eng\".\n"
+#~ "\n"
+#~ "Tốt nhất là bạn ghi ra tất cả các mã ngôn ngữ dùng được cho các ngôn ngữ "
+#~ "bạn cần. Nếu có, phụ đề tự động cũng sẽ được tải.\n"
+#~ "\n"
+#~ "Hoặc bạn có thể ghi \"all\" để tải tất cả tiêu đề, bao gồm cả phụ đề tự "
+#~ "động. Để bỏ qua tiêu đề tự động, hãy tắt lựa chọn ở dưới."
+
+#~ msgid "Disable"
+#~ msgstr "Vô hiệu hóa"
+
+#~ msgid "Disable Keyring?"
+#~ msgstr "Vô hiệu hóa keyring?"
+
+#~ msgid ""
+#~ "Disabling the keyring will delete all data currently stored inside. Are "
+#~ "you sure you want to disable it?"
+#~ msgstr ""
+#~ "Khi vô hiệu hóa keyring, bạn sẽ đồng thời mất dữ liệu được lưu trữ trong "
+#~ "đó. Bạn có chắc chắn bạn muốn vô hiệu hóa?"
+
+#~ msgid "Disallow Conversions"
+#~ msgstr "Không cho phép chuyển đổi"
+
+#~ msgid "Download Specific Timeframe"
+#~ msgstr "Tải trong khung thời gian cụ thể"
+
+#~ msgid "Download using aria2 has started"
+#~ msgstr "Bắt đầu tải bằng aria2"
+
+#~ msgid "Download using ffmpeg has started"
+#~ msgstr "Bắt đầu tải bằng ffmpeg"
+
+#, csharp-format
+#~ msgid "Downloading {0:f2}% ({1})"
+#~ msgstr "Đang tải {0:f2}% ({1})"
+
+#~ msgid "Downloading..."
+#~ msgstr "Đang tải..."
+
+#~ msgid ""
+#~ "Enable to use aria2 downloader. It can be faster, but you will not see "
+#~ "download progress."
+#~ msgstr ""
+#~ "Bật để sử dụng trình tải aria2. Trình tải này có thể nhanh hơn, nhưng bạn "
+#~ "sẽ không thấy tiến trình tải."
+
+#~ msgid "End Time (Invalid)"
+#~ msgstr "Thời điểm kết thúc (không hợp lệ)"
+
+#~ msgid "Enter URL here"
+#~ msgstr "Nhập URL vào đây"
+
+#~ msgid "Failed to enable keyring."
+#~ msgstr "Bật keyring thất bại."
+
+#~ msgid ""
+#~ "If enabled, Parabolic will download the appropriate video/audio format "
+#~ "for the selected quality without converting to other formats. (You will "
+#~ "be unable to select a file format)"
+#~ msgstr ""
+#~ "Nếu bật, Parabolic sẽ tự tải định dạng video/audio thích hợp đối với mức "
+#~ "chất lượng đã chọn mà không chuyển đổi sang định dạng khác. (Bạn sẽ không "
+#~ "thể chọn định dạng của tệp)"
+
+#~ msgid ""
+#~ "In combination with the trigger, completed notifications will only be "
+#~ "shown if the window is not focused."
+#~ msgstr ""
+#~ "Với điều kiện này, thông báo hoàn tất chỉ hiển thị khi cửa sổ đang không "
+#~ "được tập trung vào."
+
+#~ msgid "Keyring Credential"
+#~ msgstr "Chứng chỉ trong keyring"
+
+#~ msgid "Keyring Disabled"
+#~ msgstr "Đã vô hiệu hóa keyring"
+
+#~ msgid "Keyring locked"
+#~ msgstr "Đã khóa keyring"
+
+#~ msgid "Keyring locked."
+#~ msgstr "Đã khóa keyring."
+
+#~ msgid "Language Code Information"
+#~ msgstr "Thông tin về mã ngôn ngữ"
+
+#~ msgid "Leave empty to download from start."
+#~ msgstr "Để trống để tải từ đầu."
+
+#~ msgid "List of supported sites"
+#~ msgstr "Danh sách các trang được hỗ trợ"
+
+#~ msgid "Make thumbnail square, useful when downloading music."
+#~ msgstr "Cắt thumbnail thành hình vuông, hữu ích khi tải nhạc."
+
+#~ msgid "Maximum Quality"
+#~ msgstr "Mức chất lượng tối đa"
+
+#~ msgid ""
+#~ "Media can possibly be cut inaccurately.\n"
+#~ "Enabling this option will disable the use of aria2 as the downloader if "
+#~ "it is enabled."
+#~ msgstr ""
+#~ "Media có khả năng bị cắt lệch.\n"
+#~ "Bật lựa chọn này để tắt aria2 nếu trình tải này đang được bật."
+
+#~ msgid "Media URL (Invalid)"
+#~ msgstr "URL của media (không hợp lệ)"
+
+#~ msgid ""
+#~ "Minimize to the system tray instead of quitting the application when the "
+#~ "window is closed."
+#~ msgstr "Thu nhỏ thay vì thoát ứng dụng khi đóng cửa sổ."
+
+#~ msgid "No active internet connection"
+#~ msgstr "Không có kết nối internet"
+
+#~ msgid "No Completed Downloads"
+#~ msgstr "Không có mục tải xuống hoàn tất"
+
+#~ msgid "No Previous Downloads"
+#~ msgstr "Không có mục tải xuống trước đây"
+
+#~ msgid "No Queued Downloads"
+#~ msgstr "Không có mục tải xuống trong hàng đợi"
+
+#~ msgid "Preparing..."
+#~ msgstr "Đang chuẩn bị..."
+
+#~ msgid "PREVIEW"
+#~ msgstr "XEM TRƯỚC"
+
+#~ msgid "Reset"
+#~ msgstr "Đặt lại"
+
+#~ msgid "Reset Keyring?"
+#~ msgstr "Đặt lại keyring?"
+
+#~ msgid "Reset to default"
+#~ msgstr "Đặt lại về mặc định"
+
+#~ msgid "Restart the app to unlock the keyring."
+#~ msgstr "Khởi động lại ứng dụng để mở khóa keyring."
+
+#~ msgid "Restart To Apply Theme?"
+#~ msgstr "Khởi động lại để áp dụng chủ đề?"
+
+#~ msgid "Retry Download"
+#~ msgstr "Thử tải lại"
+
+#~ msgid "Save Folder (Invalid)"
+#~ msgstr "Thư mục lưu (không hợp lệ)"
+
+#~ msgid "Search for downloads, history, and more"
+#~ msgstr "Tìm các mục tải xuống, mục lịch sử, ..."
+
+#~ msgid "Select items to download or change file names."
+#~ msgstr "Chọn mục để tải hoặc để đổi tên tệp."
+
+#~ msgid ""
+#~ "Some downloads are still in progress.\n"
+#~ "Are you sure you want to close Parabolic and stop the running downloads?"
+#~ msgstr ""
+#~ "Parabolic còn đang tải chưa xong.\n"
+#~ "Bạn có chắc muốn đóng Parabolic và hủy các mục đó?"
+
+#~ msgid "Some downloads finished with errors!"
+#~ msgstr "Một số lượt tải đã hoàn tất kèm lỗi!"
+
+#~ msgid "Splits the video into multiple smaller ones based on its chapters."
+#~ msgstr "Tách video thành nhiều phần dựa vào chương."
+
+#~ msgid "SponsorBlock Information (opens in a web browser)"
+#~ msgstr "Thông tin về SponsorBlock (mở trong trình duyệt)"
+
+#~ msgid "Start Time (Invalid)"
+#~ msgstr "Thời điểm bắt đầu (không hợp lệ)"
+
+#~ msgid "Subtitle Languages"
+#~ msgstr "Ngôn ngữ của phụ đề"
+
+#~ msgid "Subtitle Languages (Comma-Separated)"
+#~ msgstr "Ngôn ngữ của phụ đề (cách nhau bởi dấu phẩy)"
+
+#~ msgid "Subtitle Languages (Invalid)"
+#~ msgstr "Ngôn ngữ của phụ đề (không hợp lệ)"
+
+#~ msgid ""
+#~ "This option's state will be remembered and restored for future downloads."
+#~ msgstr ""
+#~ "Lựa chọn này sẽ được ghi nhớ và khôi phục lại cho các lượt tải trong "
+#~ "tương lai."
+
+#~ msgid ""
+#~ "This will delete the previous keyring removing all passwords with it. "
+#~ "This action is irreversible."
+#~ msgstr ""
+#~ "Tác vụ này sẽ xóa keyring trước đó và mọi mật khẩu trong đó. Bạn sẽ không "
+#~ "thể khôi phục lại keyring."
+
+#~ msgid "Unable to disable keyring."
+#~ msgstr "Không thể vô hiệu hóa keyring."
+
+#~ msgid "Unable to reset keyring."
+#~ msgstr "Không thể đặt lại keyring."
+
+#~ msgid "Undo Title Editing"
+#~ msgstr "Hoàn lại các chỉnh sửa trong tiêu đề"
+
+#~ msgid "Unlock Keyring"
+#~ msgstr "Mở khóa keyring"
+
+#~ msgid "Unset Cookies File"
+#~ msgstr "Bỏ đặt tệp cookie"
+
+#~ msgid ""
+#~ "Use keyring to safely store credentials for sites that require a user "
+#~ "name and password to login."
+#~ msgstr ""
+#~ "Sửa dụng keyring để an toàn lưu chứng chỉ cho các trang có yêu cầu tên và "
+#~ "mật khẩu để đăng nhập."
+
+#~ msgid "User Name"
+#~ msgstr "Tên đăng nhập"
+
+#~ msgid "Waiting..."
+#~ msgstr "Đang chờ..."
+
+#, csharp-format
+#~ msgid ""
+#~ "Would you like to restart {0} to apply the new theme?\n"
+#~ "Any unsaved work will be lost."
+#~ msgstr ""
+#~ "Bạn có muốn khởi động lại {0} để áp dụng chủ đề mới?\n"
+#~ "Mọi tác vụ chưa lưu sẽ bị mất."
+
+#~ msgid "Leave empty to download to end."
+#~ msgstr "Để trống để tải đến cuối."
+
+#~ msgid "Manage previously downloaded media."
+#~ msgstr "Quản lý các media đã tải."
+
+#~ msgid "Disable Keyring"
+#~ msgstr "Vô hiệu hóa keyring?"
+
+#~ msgid "Migrate to Secret-Secured Keyring"
+#~ msgstr "Migrate sang keyring bảo mật bằng mã"
+
+#~ msgid "Migrate Keyring"
+#~ msgstr "Migrate keyring"
+
+#~ msgid "Skip"
+#~ msgstr "Lướt qua"
+
+#~ msgid "Unlock"
+#~ msgstr "Mở khóa"
+
+#~ msgid "Hide the window instead of quitting if there are downloads running."
+#~ msgstr "Ẩn cửa sổ thay vì thoát nếu Parabolic còn đang tải."
+
+#~ msgid "Apply"
+#~ msgstr "Áp dụng"
+
+#, fuzzy
+#~ msgid "Copied debug info to clipboard."
+#~ msgstr "Chép vào Clipboard"
+
+#, fuzzy, csharp-format
+#~ msgid "Remaining Downloads: {0}"
+#~ msgstr "Thử lại Các Tải xuống Thất bại"
+
+#~ msgid "— A basic yt-dlp frontend"
+#~ msgstr "— Một giao diện yt-dlp đơn giản"
+
+#~ msgid ""
+#~ "— Supports downloading videos in multiple formats (mp4, webm, mp3, opus, "
+#~ "flac, and wav)"
+#~ msgstr ""
+#~ "— Hỗ trợ tải về các băng hình dưới nhiều định dạng (mp4, webm, mp3, opus, "
+#~ "flac, và wav)"
+
+#~ msgid "— Run multiple downloads at a time"
+#~ msgstr "— Chạy nhiều tải xuống cùng một lúc"
+
+#~ msgid "— Supports downloading metadata and video subtitles"
+#~ msgstr "— Hỗ trợ tải về siêu dữ liệu và phụ đề"
+
+#, fuzzy
+#~ msgid "Preparing required tools..."
+#~ msgstr "Đang chuẩn bị..."
+
+#~ msgid "Unable to setup dependencies. Please restart the app and try again."
+#~ msgstr ""
+#~ "Không thể tải xuống gói phụ thuộc. Vui lòng khởi động lại ứng dụng và thử "
+#~ "lại."
+
+#, fuzzy
+#~ msgid "Set Password"
+#~ msgstr "Mật khẩu Mới"
+
+#~ msgid "New Password"
+#~ msgstr "Mật khẩu Mới"
+
+#~ msgid "Confirm Password"
+#~ msgstr "Xác nhận Mật khẩu"
+
+#~ msgid "If the password is lost, there is no way to restore the keyring!"
+#~ msgstr "Nếu mật khẩu bị mất, sẽ không có cách nào để khôi phục lại keyring!"
+
+#~ msgid "Unable to unlock keyring. Restart the app to try again."
+#~ msgstr ""
+#~ "Không thể mở khóa keyring. Vui lòng khởi động lại ứng dụng để thử lại."
+
+#~ msgid "Keyring has not been unlocked."
+#~ msgstr "Keyring chưa được mở khóa."
+
+#~ msgid "youtube"
+#~ msgstr "youtube"
+
+#~ msgid "video"
+#~ msgstr "băng hình"
+
+#~ msgid "audio"
+#~ msgstr "âm thanh"
+
+#~ msgid "download"
+#~ msgstr "tải xuống"
+
+#~ msgid "Customize the application's user interface."
+#~ msgstr "Tùy chỉnh giao diện của ứng dụng"
+
+#~ msgid "Customize downloader settings."
+#~ msgstr "Tùy chỉnh thiết lập của trình tải xuống."
+
+#~ msgid "Customize converter settings."
+#~ msgstr "Tủy chỉnh thiết lập của bộ chuyển đổi."
+
+#~ msgid "About Tube Converter"
+#~ msgstr "Về Tube Converter"
+
+#~ msgid "Tube Converter"
+#~ msgstr "Tube Converter"
+
+#~ msgid "Get video and audio from the web"
+#~ msgstr "Tải xuống nhưng video mà bạn yêu thích"
+
+#, fuzzy
+#~ msgid "Authenticate (Invalid)"
+#~ msgstr "Thời điểm Bắt đầu (Không hợp lệ)"
+
+#~ msgid "A link has been detected in your clipboard."
+#~ msgstr "Đã phát hiện liên kết trong bảng ghi tạm."
+
+#~ msgid "Link pasted from clipboard."
+#~ msgstr "Liên kết đã được dán từ bảng ghi tạm."
+
+#~ msgid "The maximum number of connections to one server for each download."
+#~ msgstr "Số lượng kết nối tối đa với một máy chủ dành cho mỗi tải xuống."
+
+#~ msgid "If checked, media metadata will be included in the downloaded file."
+#~ msgstr ""
+#~ "Nếu được đánh dấu, siêu dữ liệu của video sẽ được bao gồm trong tệp tải "
+#~ "xuống"
+
+#~ msgid "More options for configuring the download."
+#~ msgstr "Nhiều tùy chọn hơn để định cấu hình tải xuống."
+
+#~ msgctxt "Night"
+#~ msgid "Good Morning!"
+#~ msgstr "Xin Chào!"
+
+#~ msgctxt "Morning"
+#~ msgid "Good Morning!"
+#~ msgstr "Xin Chào!"
+
+#~ msgid "Good Afternoon!"
+#~ msgstr "Xin Chào!"
+
+#~ msgid "Good Evening!"
+#~ msgstr "Xin Chào!"
+
+#~ msgid ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Contributors on GitHub ❤️ https://github.com/NickvisionApps/Parabolic/"
+#~ "graphs/contributors"
+#~ msgstr ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Contributors on GitHub ❤️ https://github.com/NickvisionApps/Parabolic/"
+#~ "graphs/contributors"
+
+#~ msgid ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Fyodor Sobolev https://github.com/fsobolev\n"
+#~ "DaPigGuy https://github.com/DaPigGuy"
+#~ msgstr ""
+#~ "Nicholas Logozzo https://github.com/nlogozzo\n"
+#~ "Fyodor Sobolev https://github.com/fsobolev\n"
+#~ "DaPigGuy https://github.com/DaPigGuy"
+
+#~ msgid ""
+#~ "David Lapshin https://github.com/daudix-UFO\n"
+#~ "Brage Fuglseth https://github.com/bragefuglseth\n"
+#~ "marcin https://github.com/martin-desktops"
+#~ msgstr ""
+#~ "David Lapshin https://github.com/daudix-UFO\n"
+#~ "Brage Fuglseth https://github.com/bragefuglseth\n"
+#~ "marcin https://github.com/martin-desktops"
+
+#~ msgid "New"
+#~ msgstr "Mới"
+
+#~ msgid ""
+#~ "Downloading required dependencies...\n"
+#~ "\n"
+#~ "(This may take some time)"
+#~ msgstr ""
+#~ "Đang tải về các gói phụ thuộc cần thiết...\n"
+#~ "\n"
+#~ "(Có thể mất một thời gian)"
+
+#~ msgid ""
+#~ "— A basic yt-dlp frontend\n"
+#~ "— Supports downloading videos in multiple formats (mp4, webm, mp3, opus, "
+#~ "flac, and wav)\n"
+#~ "— Run multiple downloads at a time\n"
+#~ "— Supports downloading metadata and video subtitles"
+#~ msgstr "Tải xuống nhưng video mà bạn yêu thích"
+
+#~ msgid "Paste From Clipboard"
+#~ msgstr "Dán Từ Clipboard"

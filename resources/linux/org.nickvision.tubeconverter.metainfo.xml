@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.nickvision.tubeconverter</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Parabolic</name>
+  <project_group>Nickvision</project_group>
+  <developer id="org.nickvision">
+    <name>Nickvision</name>
+  </developer>
+  <summary>Download web video and audio</summary>
+  <description>
+    <ul>
+      <li>A powerful yt-dlp frontend</li>
+      <li>Supports downloading videos in multiple formats (mp4, webm, mp3, opus, flac, and wav)</li>
+      <li>Run multiple downloads at a time</li>
+      <li>Supports downloading metadata and video subtitles</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">org.nickvision.tubeconverter.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Downloading files</caption>
+      <image>https://raw.githubusercontent.com/NickvisionApps/Parabolic/main/Nickvision.Parabolic.GNOME/Screenshots/Downloading.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Home page</caption>
+      <image>https://raw.githubusercontent.com/NickvisionApps/Parabolic/main/Nickvision.Parabolic.GNOME/Screenshots/Home.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dark mode</caption>
+      <image>https://raw.githubusercontent.com/NickvisionApps/Parabolic/main/Nickvision.Parabolic.GNOME/Screenshots/DarkMode.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Adding a download</caption>
+      <image>https://raw.githubusercontent.com/NickvisionApps/Parabolic/main/Nickvision.Parabolic.GNOME/Screenshots/AddDownloadDialog.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#ffc199</color>
+    <color type="primary" scheme_preference="dark">#ae0010</color>
+  </branding>
+  <url type="homepage">https://nickvision.org/Parabolic.html</url>
+  <url type="bugtracker">https://github.com/NickvisionApps/Parabolic/issues</url>
+  <url type="donation">https://github.com/sponsors/nlogozzo</url>
+  <url type="translate">https://github.com/NickvisionApps/Parabolic/blob/master/CONTRIBUTING.md#providing-translations</url>
+  <url type="contribute">https://github.com/NickvisionApps/Parabolic/blob/main/CONTRIBUTING.md</url>
+  <url type="contact">https://matrix.to/#/#nickvision:matrix.org</url>
+  <url type="vcs-browser">https://github.com/NickvisionApps/Parabolic</url>
+  <provides>
+    <binary>org.nickvision.tubeconverter</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <releases>
+    <release version="2026.2.2" date="2026-02-09">
+      <description translate="no">
+        <p>- Added the ability to see audio language of video formats if applicable</p>
+        <p>- Improved display of yt-dlp progress</p>
+        <p>- Fixed an issue where yt-dlp errors weren't reported correctly</p>
+        <p>- Fixed an issue where source data was not removed for playlist media</p>
+        <p>- Fixed an issue where track numbers were starting at 0 instead of 1 for playlists</p>
+        <p>- Fixed an issue where the browser extension was unable to open Parabolic on Linux</p>
+        <p>- Fixed an issue where aria2c progress did not show on Linux</p>
+        <p>- Fixed an issue where some settings did not save on Linux</p>
+        <p>- Fixed an issue where Parabolic would not close on Linux</p>
+        <p>- Fixed an issue where Parabolic did not open on Windows</p>
+      </description>
+    </release>
+  </releases>
+</component>
